@@ -1,0 +1,2347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AstroCal2027//EN//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Astronomy Calendar · Basic
+X-WR-CALDESC:Times are stored in UTC\; your calendar app converts them to y
+ our device time zone.
+BEGIN:VEVENT
+UID:LEGEND-EMOJI-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📖 Title emoji legend — see notes 💡 [Regional] [Equipment gu
+ ide] [Conditions apply]
+DESCRIPTION:Emoji used in this calendar's titles:\n👀 naked eye | 🔭 bi
+ noculars or telescope | 🕶️ proper solar filter required (eclipses) | 
+ ⚠️ special caution\n🌍 regional visibility | 🌅 dawn or dusk | 
+ 🔗 source links in notes | 💡 extra notes\n🌑 New Moon | 🌓 First 
+ Quarter | 🌕 Full Moon | 🌗 Last Quarter | 🌙 Moon-related | ☀️ 
+ Sun-related | 🌠 meteor shower | ☄️ comet or asteroid | 🪐 planet 
+ | ✨ star or cluster\n📆 the 24 Chinese solar terms | ↩️ planet sta
+ tionary point (retrograde/direct) | 📐 opposition\, elongation\, perigee
+  and other geometry | 🚀💥 space and small-body anniversaries\n⭐ wor
+ th watching | ⭐⭐ highlight of the year | ⭐⭐⭐ not to be missed. S
+ tars reflect importance\, rarity and observing value.\n\n🔗 Sources: htt
+ ps://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Veri
+ fied against official source | verified 2026-12-14
+CATEGORIES:legend
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:LEGEND-TIME-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📖 How times and data work — see notes 💡 [Regional] [Conditi
+ ons apply]
+DESCRIPTION:Events with a specific moment are stored in UTC and your phone 
+ converts them to your device's time zone\; Beijing time = UTC + 8.\nDate-o
+ nly (all-day) events use UTC dates\, so in your time zone the actual date 
+ may differ by one day.\nEach event ends with its data source and status: v
+ erified against an official source\, cross-checked across sources\, single
+  secondary source\, or model prediction. Predictions are not guaranteed.\n
+ Eclipses and occultations are visible only in certain regions\; follow the
+  visibility notes in each event. Always use ISO 12312-2 solar filters to w
+ atch eclipses.\n\n🔗 Sources: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027
+ /rekiyou272.html\nData status: Verified against official source | verified
+  2026-12-14
+CATEGORIES:legend
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-GWE-20270103@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T175801Z
+DTEND:20270103T185801Z
+SUMMARY:⭐🪐📐🌅 Venus Greatest Western Elongation (46°57′) [Cond
+ itions apply]
+DESCRIPTION:Venus Greatest Western Elongation: about Beijing Jan 4 03h\, 46
+ °57′ from the Sun (NAOJ).\nLook low in the east before sunrise. Venus r
+ ises about 4 hours before the Sun\, the best morning-star view (Sky at Nig
+ ht)\; magnitude about −4.6 (Star Walk).\n\n🔗 Sources: https://eco.mtk
+ .nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027 https://e
+ co.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027 https://e
+ co.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&year=2027\nDa
+ ta status: Verified against official source | verified 2026-12-14\n\nAudit
+  note: Skyfield 1.55 + JPL DE440. Greatest elongation recomputed as the ma
+ ximum geocentric apparent planet–Sun angular separation. Recomputed time
+ : 2027-01-03 17:58:00.735 UTC (Beijing Jan 4 01:58)\; It differs from the 
+ source-table time by -62.0 minutes (calculation minus source). The source 
+ definitions differ\; this event uses the explicit geometric definition abo
+ ve and the discrepancy is retained for review. Original value: 2027-01-03 
+ 19:00:00 UTC.
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Venus Greatest Western Elongation (46°57′) [
+ Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Venus Greatest Western Elongation (46°57′) [
+ Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-QUA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270104T032500Z
+DTEND:20270104T042500Z
+SUMMARY:⭐🌠👀 Quadrantids Peak [Conditions apply]
+DESCRIPTION:Peak: Jan 4 03:25 UTC | Beijing Jan 4 11:25 (daytime). Active D
+ ec 28 – Jan 12\, ZHR ~80 (can vary 60–200).\nMoonlight is no problem. 
+ The peak is brief and falls in Beijing daytime\; watch the nights around i
+ t. IMO notes 5–7 days after the peak remain usable.\n\n🔗 Sources: htt
+ ps://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified agains
+ t official source | verified 2026-12-14\n\nObserving note: actual counts d
+ epend on moonlight\, weather\, light pollution\, and radiant altitude. ZHR
+  is an idealized zenithal hourly rate\, not the number an observer will ne
+ cessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Quadrantids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Quadrantids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270105-285@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270105T141000Z
+DTEND:20270105T144000Z
+SUMMARY:📆 Minor Cold
+DESCRIPTION:Minor Cold (小寒): Beijing Jan 5 22:10 (UTC 01-05 14:10). The
+  Sun reaches ecliptic longitude 285°\; one of the 24 Chinese solar terms.
+ \nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:/
+ /eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270107@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270107T202400Z
+DTEND:20270107T205400Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Jan 7 20:24 UTC | Beijing Jan 8 04:24.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\nSmallest New 
+ Moon of 2027: about 406\,521 km away at New Moon\, the farthest of the yea
+ r (moonblink).\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases
+ 2001.html https://moonblink.info/Eclipse/astro/table/2027\nData status: Ve
+ rified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270115@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270115T203400Z
+DTEND:20270115T210400Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Jan 15 20:34 UTC | Beijing Jan 16 04:34.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270120-300@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270120T073000Z
+DTEND:20270120T080000Z
+SUMMARY:📆 Major Cold
+DESCRIPTION:Major Cold (大寒): Beijing Jan 20 15:30 (UTC 01-20 07:30). Th
+ e Sun reaches ecliptic longitude 300°\; one of the 24 Chinese solar terms
+ .\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:
+ //eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270122@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270122T121700Z
+DTEND:20270122T124700Z
+SUMMARY:🌕 Full Moon (Supermoon) [Conditions apply]
+DESCRIPTION:Full Moon: Jan 22 12:17 UTC | Beijing Jan 22 20:17.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\nSupermoon: the 
+ Moon is near perigee at Full Moon\, about 357\,644 km away\, the closest F
+ ull Moon of 2027.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/pha
+ ses2001.html https://moonblink.info/Eclipse/astro/table/2027 https://starw
+ alk.space/en/news/astronomical-events-calendar-2027\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon (Supermoon) [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270129@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270129T105500Z
+DTEND:20270129T112500Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Jan 29 10:55 UTC | Beijing Jan 29 18:55.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270204-315@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270204T014600Z
+DTEND:20270204T021600Z
+SUMMARY:📆 Beginning of Spring
+DESCRIPTION:Beginning of Spring (立春): Beijing Feb 4 09:46 (UTC 02-04 01
+ :46). The Sun reaches ecliptic longitude 315°\; one of the 24 Chinese sol
+ ar terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources
+ : https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status:
+  Verified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270206-SE-A@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270206T160000Z
+DTEND:20270206T170000Z
+SUMMARY:⭐⭐☀️🕶️🌍 Annular Solar Eclipse (Greatest) [Regional]
+  [Conditions apply]
+DESCRIPTION:Greatest eclipse: Feb 6 16:00 UTC | Beijing Feb 7 00:00. The ca
+ lendar block only marks the moment of greatest eclipse.\nType: annular sol
+ ar eclipse (Saros 131). NASA: magnitude 0.928\, max central duration 7m51s
+ \, path width ~282 km\, greatest-eclipse point ~31.3°S 48.5°W.\n🌍 Vis
+ ibility: the annular path crosses South America (Cambridge)\; outside the 
+ path only a partial eclipse or nothing is seen. See the NASA eclipse map f
+ or exact extent.\n⚠️ Always use solar filters/eclipse glasses meeting 
+ ISO 12312-2. Ordinary sunglasses do NOT protect your eyes.\n\n🔗 Sources
+ : https://eclipse.gsfc.nasa.gov/OH/OH2027.html https://www.cambridge.org/t
+ urnleft/pages/whats_up_tonight/calendar2027\nData status: Verified against
+  official source | verified 2026-12-14
+CATEGORIES:solar_eclipse_annular
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐☀️🕶️🌍 Annular Solar Eclipse (Greatest) [Regio
+ nal] [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐☀️🕶️🌍 Annular Solar Eclipse (Greatest) [Regio
+ nal] [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-JUP-OPP-20270211@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270211T002900Z
+DTEND:20270211T012900Z
+SUMMARY:⭐🪐📐👀 Jupiter at Opposition [Equipment guide]
+DESCRIPTION:Jupiter at opposition: Beijing Feb 11 08:29 (NAOJ).\nUp all nig
+ ht in Leo at about magnitude −2.6\; naked eye\, and a small telescope sh
+ ows cloud belts and the four big moons (Star Walk).\n\n🔗 Sources: https
+ ://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027
+  https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027
+  https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&yea
+ r=2027\nData status: Verified against official source | verified 2026-12-1
+ 4
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐👀 Jupiter at Opposition [Equipment guide]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐👀 Jupiter at Opposition [Equipment guide]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270214@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270214T075800Z
+DTEND:20270214T082800Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Feb 14 07:58 UTC | Beijing Feb 14 15:58.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270218-330@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270218T213300Z
+DTEND:20270218T220300Z
+SUMMARY:📆 Rain Water
+DESCRIPTION:Rain Water (雨水): Beijing Feb 19 05:33 (UTC 02-18 21:33). Th
+ e Sun reaches ecliptic longitude 330°\; one of the 24 Chinese solar terms
+ .\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:
+ //eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MAR-OPP-20270219@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270219T155100Z
+DTEND:20270219T165100Z
+SUMMARY:⭐⭐🪐📐👀 Mars at Opposition [Equipment guide]
+DESCRIPTION:Mars at opposition: Beijing Feb 19 23:51 (NAOJ).\nUp all night 
+ in Leo at about magnitude −1.2\; closest approach on Feb 20 at about 101
+ .4 million km\, one of the best telescope periods for Mars in 2027 (Star W
+ alk).\n\n🔗 Sources: https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phen
+ omena_en.cgi?lst=8&year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cand
+ e/phenomena_en.cgi?year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cand
+ e/phenomena_en.cgi?lst=1&year=2027\nData status: Verified against official
+  source | verified 2026-12-14
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🪐📐👀 Mars at Opposition [Equipment guide]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🪐📐👀 Mars at Opposition [Equipment guide]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270220-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270220T211200Z
+DTEND:20270221T011300Z
+SUMMARY:⭐🌕👀🌍 Penumbral Lunar Eclipse [Regional] [Conditions appl
+ y]
+DESCRIPTION:Penumbral phase: Feb 20 21:12 UTC to Feb 21 01:13 UTC\; greates
+ t eclipse Feb 20 23:13 UTC.\nBeijing time: starts Feb 21 05:12\, greatest 
+ Feb 21 07:13\, ends Feb 21 09:13.\nNASA: penumbral magnitude 0.927 (Saros 
+ 143). In a penumbral eclipse the Moon only dims slightly\; there is no dar
+ k 'bite'.\n🌍 Visibility: Americas\, Europe\, Africa\, Asia per Space.co
+ m\; actual visibility depends on the Moon being above your horizon.\nThe s
+ ame-day Full Moon is also a supermoon (Star Walk: the second and last of 2
+ 027\; about 363\,306 km away\, moonblink).\n\n🔗 Sources: https://eclips
+ e.gsfc.nasa.gov/OH/OH2027.html https://www.space.com/33786-lunar-eclipse-g
+ uide.html https://starwalk.space/en/news/astronomical-events-calendar-2027
+  https://moonblink.info/Eclipse/astro/table/2027\nData status: Verified ag
+ ainst official source | verified 2026-12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌕👀🌍 Penumbral Lunar Eclipse [Regional] [Conditions 
+ apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌕👀🌍 Penumbral Lunar Eclipse [Regional] [Conditions 
+ apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270228@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270228T051600Z
+DTEND:20270228T054600Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Feb 28 05:16 UTC | Beijing Feb 28 13:16.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270305-345@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270305T194000Z
+DTEND:20270305T201000Z
+SUMMARY:📆 Awakening of Insects
+DESCRIPTION:Awakening of Insects (惊蛰): Beijing Mar 6 03:40 (UTC 03-05 1
+ 9:40). The Sun reaches ecliptic longitude 345°\; one of the 24 Chinese so
+ lar terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Source
+ s: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status
+ : Verified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270308@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270308T092900Z
+DTEND:20270308T095900Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Mar 8 09:29 UTC | Beijing Mar 8 17:29.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\n\n🔗 Source
+ s: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verif
+ ied against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270315@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270315T162500Z
+DTEND:20270315T165500Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Mar 15 16:25 UTC | Beijing Mar 16 00:25.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MER-GWE-20270317@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270317T064959Z
+DTEND:20270317T074959Z
+SUMMARY:⭐🪐📐🌅 Mercury Greatest Western Elongation (27°38′) [Co
+ nditions apply]
+DESCRIPTION:Mercury Greatest Western Elongation: about Beijing Mar 17 15h\,
+  27°38′ from the Sun (NAOJ).\nLook low in the east before sunrise. Merc
+ ury stays near the Sun and needs a clear low horizon.\n\n🔗 Sources: htt
+ ps://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=20
+ 27 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=20
+ 27 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&y
+ ear=2027\nData status: Verified against official source | verified 2026-12
+ -14\n\nAudit note: Skyfield 1.55 + JPL DE440. Greatest elongation recomput
+ ed as the maximum geocentric apparent planet–Sun angular separation. Rec
+ omputed time: 2027-03-17 06:49:59.477 UTC (Beijing Mar 17 14:49)\; It diff
+ ers from the source-table time by -10.0 minutes (calculation minus source)
+ . The source definitions differ\; this event uses the explicit geometric d
+ efinition above and the discrepancy is retained for review. Original value
+ : 2027-03-17 07:00:00 UTC.
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Mercury Greatest Western Elongation (27°38′)
+  [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Mercury Greatest Western Elongation (27°38′)
+  [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270320-0@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270320T202500Z
+DTEND:20270320T205500Z
+SUMMARY:⭐📆☀️🌍 Spring Equinox [Conditions apply]
+DESCRIPTION:Spring Equinox (春分): Beijing Mar 21 04:25 (UTC 03-20 20:25)
+ . The Sun reaches ecliptic longitude 0°\; one of the 24 Chinese solar ter
+ ms.\nThe Sun crosses the celestial equator heading north: astronomical spr
+ ing in the north\, autumn in the south\; day and night are roughly equal.\
+ nTime source: NAOJ 2027 almanac (JST converted)\; matches the U.S. Naval O
+ bservatory.\n\n🔗 Sources: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/re
+ kiyou272.html https://weather.gov/media/ind/seasons.pdf\nData status: Veri
+ fied against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Spring Equinox [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Spring Equinox [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270322@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270322T104400Z
+DTEND:20270322T111400Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Mar 22 10:44 UTC | Beijing Mar 22 18:44.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270330@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270330T005400Z
+DTEND:20270330T012400Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Mar 30 00:54 UTC | Beijing Mar 30 08:54.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-252P-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:🌠🔭 252P/LINEAR Dust-trail Encounter (predicted) [Conditions a
+ pply]
+DESCRIPTION:Model predictions cited by IMO: 1984 dust trail\, Maslov predic
+ ts Apr 2 02:55 UT\, Vaubaillon Apr 1 19:39 UT\; Maslov estimates ZHR ~10
+ –20.\nVaubaillon warns the trail is perturbed\; the encounter may happen
+  anywhere between Mar 31 and Apr 2\, so check whenever the radiant is abov
+ e the horizon.\nRadiant: RA 76°\, Dec -12° (about 4° SW of β Orionis).
+  A weaker earlier encounter (1963/1968 trails): Mar 31 14–16h UT\, very 
+ low density.\n⚠️ Model prediction only\; activity is not guaranteed.\n
+ \n🔗 Sources: https://imo.net/files/meteor-shower/cal2027.pdf\nData stat
+ us: Model prediction (not guaranteed) | verified 2026-12-14\n\nObserving n
+ ote: actual counts depend on moonlight\, weather\, light pollution\, and r
+ adiant altitude. ZHR is an idealized zenithal hourly rate\, not the number
+  an observer will necessarily see per hour.
+CATEGORIES:meteor_encounter_predicted
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠🔭 252P/LINEAR Dust-trail Encounter (predicted) [Conditio
+ ns apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270405-15@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270405T001700Z
+DTEND:20270405T004700Z
+SUMMARY:📆 Clear and Bright
+DESCRIPTION:Clear and Bright (清明): Beijing Apr 5 08:17 (UTC 04-05 00:17
+ ). The Sun reaches ecliptic longitude 15°\; one of the 24 Chinese solar t
+ erms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: ht
+ tps://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Ver
+ ified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270406@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270406T235100Z
+DTEND:20270407T002100Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Apr 6 23:51 UTC | Beijing Apr 7 07:51.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\n\n🔗 Source
+ s: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verif
+ ied against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270413@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270413T225700Z
+DTEND:20270413T232700Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Apr 13 22:57 UTC | Beijing Apr 14 06:57.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270420-30@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270420T071800Z
+DTEND:20270420T074800Z
+SUMMARY:📆 Grain Rain
+DESCRIPTION:Grain Rain (谷雨): Beijing Apr 20 15:18 (UTC 04-20 07:18). Th
+ e Sun reaches ecliptic longitude 30°\; one of the 24 Chinese solar terms.
+ \nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:/
+ /eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270420@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270420T222700Z
+DTEND:20270420T225700Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Apr 20 22:27 UTC | Beijing Apr 21 06:27.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-LYR-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270423T014000Z
+DTEND:20270423T024000Z
+SUMMARY:🌠👀 Lyrids Peak [Conditions apply]
+DESCRIPTION:Peak: Apr 23 01:40 UTC | Beijing Apr 23 09:40. Active Apr 14–
+ 30\, ZHR ~18.\n⚠️ Full Moon was on Apr 20\, so moonlight is strong. IM
+ O rates this the worst moon conditions of the year.\n\n🔗 Sources: https
+ ://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified against 
+ official source | verified 2026-12-14\n\nObserving note: actual counts dep
+ end on moonlight\, weather\, light pollution\, and radiant altitude. ZHR i
+ s an idealized zenithal hourly rate\, not the number an observer will nece
+ ssarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Lyrids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Lyrids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270428@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270428T201800Z
+DTEND:20270428T204800Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Apr 28 20:18 UTC | Beijing Apr 29 04:18.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270505-45@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270505T172500Z
+DTEND:20270505T175500Z
+SUMMARY:📆 Beginning of Summer
+DESCRIPTION:Beginning of Summer (立夏): Beijing May 6 01:25 (UTC 05-05 17
+ :25). The Sun reaches ecliptic longitude 45°\; one of the 24 Chinese sola
+ r terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources:
+  https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: 
+ Verified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-ETA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270506T090000Z
+DTEND:20270506T100000Z
+SUMMARY:⭐🌠👀 η-Aquariids Peak [Conditions apply]
+DESCRIPTION:Peak: May 6 09:00 UTC | Beijing May 6 17:00. Active Apr 19 – 
+ May 28\, ZHR ~50 (40–80+).\nMeteors are only seen in the hours before da
+ wn\; best south of about 40°N (IMO). No moonlight at the 2027 maximum.\n\
+ n🔗 Sources: https://imo.net/files/meteor-shower/cal2027.pdf\nData statu
+ s: Verified against official source | verified 2026-12-14\n\nObserving not
+ e: actual counts depend on moonlight\, weather\, light pollution\, and rad
+ iant altitude. ZHR is an idealized zenithal hourly rate\, not the number a
+ n observer will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 η-Aquariids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 η-Aquariids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270506@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270506T105800Z
+DTEND:20270506T112800Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: May 6 10:58 UTC | Beijing May 6 18:58.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\n\n🔗 Source
+ s: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verif
+ ied against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-SAT-20270507@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270507T184804Z
+DTEND:20270507T194804Z
+SUMMARY:🪐🌅 Venus–Saturn Conjunction [Equipment guide] [Conditions a
+ pply]
+DESCRIPTION:Venus meets Saturn: May 7 (UTC)\, about 0.6° apart in Pisces (
+ Star Walk)\; Venus (about −3.9) is far brighter than Saturn (about 0.7) 
+ and is a handy guide to it.\nBefore sunrise on May 7–8\; binoculars help
+ \; best from southern latitudes and the tropics.\n\n🔗 Sources: https://
+ starwalk.space/en/news/astronomical-events-calendar-2027\nData status: Cro
+ ss-checked across secondary sources (pending ephemeris check) | verified 2
+ 026-12-14\n\nAudit note: Skyfield 1.55 + JPL DE440. Conjunction recomputed
+  at a 0° geocentric apparent ecliptic-longitude difference. Recomputed ti
+ me: 2027-05-07 18:48:03.923 UTC (Beijing May 8 02:48)\; The source provide
+ d only a UTC date\, so no minute difference can be compared. The source de
+ finitions differ\; this event uses the explicit geometric definition above
+  and the discrepancy is retained for review. Original value: 全天.
+CATEGORIES:conjunction
+URL:https://starwalk.space/en/news/astronomical-events-calendar-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐🌅 Venus–Saturn Conjunction [Equipment guide] [Conditio
+ ns apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270513@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270513T044400Z
+DTEND:20270513T051400Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: May 13 04:44 UTC | Beijing May 13 12:44.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270520@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270520T105900Z
+DTEND:20270520T112900Z
+SUMMARY:🌕 Full Moon (Seasonal Blue Moon) [Conditions apply]
+DESCRIPTION:Full Moon: May 20 10:59 UTC | Beijing May 20 18:59.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\nSeasonal Blue M
+ oon: the third of four Full Moons between the March equinox and the June s
+ olstice.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.h
+ tml https://starwalk.space/en/news/astronomical-events-calendar-2027 https
+ ://starwalk.space/en/news/astronomical-events-calendar-2027\nData status: 
+ Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon (Seasonal Blue Moon) [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270521-60@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270521T061800Z
+DTEND:20270521T064800Z
+SUMMARY:📆 Grain Buds
+DESCRIPTION:Grain Buds (小满): Beijing May 21 14:18 (UTC 05-21 06:18). Th
+ e Sun reaches ecliptic longitude 60°\; one of the 24 Chinese solar terms.
+ \nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:/
+ /eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270528@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270528T135800Z
+DTEND:20270528T142800Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: May 28 13:58 UTC | Beijing May 28 21:58.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270604@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270604T194000Z
+DTEND:20270604T201000Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Jun 4 19:40 UTC | Beijing Jun 5 03:40.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\n\n🔗 Source
+ s: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verif
+ ied against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270605-75@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270605T212600Z
+DTEND:20270605T215600Z
+SUMMARY:📆 Grain in Ear
+DESCRIPTION:Grain in Ear (芒种): Beijing Jun 6 05:26 (UTC 06-05 21:26). T
+ he Sun reaches ecliptic longitude 75°\; one of the 24 Chinese solar terms
+ .\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:
+ //eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270611@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270611T105600Z
+DTEND:20270611T112600Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Jun 11 10:56 UTC | Beijing Jun 11 18:56.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270619@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270619T004400Z
+DTEND:20270619T011400Z
+SUMMARY:🌕 Full Moon (Micromoon) [Conditions apply]
+DESCRIPTION:Full Moon: Jun 19 00:44 UTC | Beijing Jun 19 08:44.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\nMicromoon: the 
+ Moon is near apogee at Full Moon\, about 401\,951 km away\, appearing slig
+ htly smaller.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2
+ 001.html https://moonblink.info/Eclipse/astro/table/2027 https://starwalk.
+ space/en/news/astronomical-events-calendar-2027\nData status: Verified aga
+ inst official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon (Micromoon) [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270621-90@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270621T141100Z
+DTEND:20270621T144100Z
+SUMMARY:⭐📆☀️🌍 Summer Solstice [Conditions apply]
+DESCRIPTION:Summer Solstice (夏至): Beijing Jun 21 22:11 (UTC 06-21 14:11
+ ). The Sun reaches ecliptic longitude 90°\; one of the 24 Chinese solar t
+ erms.\nThe Sun reaches its northernmost point: the longest day in the nort
+ h\, astronomical summer there and winter in the south.\nTime source: NAOJ 
+ 2027 almanac (JST converted)\; matches the U.S. Naval Observatory.\n\n🔗
+  Sources: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html https
+ ://weather.gov/media/ind/seasons.pdf\nData status: Verified against offici
+ al source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Summer Solstice [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Summer Solstice [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270627@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270627T045400Z
+DTEND:20270627T052400Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Jun 27 04:54 UTC | Beijing Jun 27 12:54.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270704@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270704T030200Z
+DTEND:20270704T033200Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Jul 4 03:02 UTC | Beijing Jul 4 11:02.\nDark skies ar
+ ound New Moon are best for faint objects and the Milky Way.\n\n🔗 Source
+ s: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verif
+ ied against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270707-105@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270707T073700Z
+DTEND:20270707T080700Z
+SUMMARY:📆 Minor Heat
+DESCRIPTION:Minor Heat (小暑): Beijing Jul 7 15:37 (UTC 07-07 07:37). The
+  Sun reaches ecliptic longitude 105°\; one of the 24 Chinese solar terms.
+ \nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:/
+ /eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270710@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270710T183900Z
+DTEND:20270710T190900Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Jul 10 18:39 UTC | Beijing Jul 11 02:39.\nFirst 
+ quarter: Moon is up in the evening\; the first half of the night is moonli
+ t.\n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nD
+ ata status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270718-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270718T155700Z
+DTEND:20270718T160900Z
+SUMMARY:🌕🌍 Penumbral Lunar Eclipse (very shallow) [Regional] [Conditi
+ ons apply]
+DESCRIPTION:Penumbral phase: Jul 18 15:57 UTC to Jul 18 16:09 UTC\; greates
+ t eclipse Jul 18 16:03 UTC.\nBeijing time: starts Jul 18 23:57\, greatest 
+ Jul 19 00:03\, ends Jul 19 00:09.\nNASA: penumbral magnitude only 0.0014 (
+ Saros 110). The Moon barely touches the penumbra and the event is not visi
+ ble to the naked eye. Listed for the record.\nSub-lunar point at greatest 
+ eclipse: ~22.0°S 121.0°E.\nThe same-day Full Moon is the smallest of 202
+ 7 (about 405\,973 km\, moonblink).\n\n🔗 Sources: https://eclipse.gsfc.n
+ asa.gov/OH/OH2027.html https://moonblink.info/Eclipse/astro/table/2027\nDa
+ ta status: Verified against official source | verified 2026-12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 Penumbral Lunar Eclipse (very shallow) [Regional] [Con
+ ditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 Penumbral Lunar Eclipse (very shallow) [Regional] [Con
+ ditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270723-120@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270723T010500Z
+DTEND:20270723T013500Z
+SUMMARY:📆 Major Heat
+DESCRIPTION:Major Heat (大暑): Beijing Jul 23 09:05 (UTC 07-23 01:05). Th
+ e Sun reaches ecliptic longitude 120°\; one of the 24 Chinese solar terms
+ .\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:
+ //eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270726@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270726T165500Z
+DTEND:20270726T172500Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Jul 26 16:55 UTC | Beijing Jul 27 00:55.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-SDA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:🌠👀 Southern δ-Aquariids Peak [Conditions apply]
+DESCRIPTION:Peak date: Jul 31 (IMO gives date only). Active Jul 12 – Aug 
+ 23\, ZHR ~25. Better from the southern hemisphere\; the α-Capricornids (Z
+ HR ~5) peak the same day.\nNo moonlight at the 2027 maximum.\n\n🔗 Sourc
+ es: https://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified
+  against official source | verified 2026-12-14\n\nObserving note: actual c
+ ounts depend on moonlight\, weather\, light pollution\, and radiant altitu
+ de. ZHR is an idealized zenithal hourly rate\, not the number an observer 
+ will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Southern δ-Aquariids Peak [Conditions apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270802-SE-T@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270802T100700Z
+DTEND:20270802T110700Z
+SUMMARY:⭐⭐⭐☀️🕶️🌍 Total Solar Eclipse (Greatest) [Regional
+ ] [Conditions apply]
+DESCRIPTION:Greatest eclipse: Aug 2 10:07 UTC | Beijing Aug 2 18:07. The ca
+ lendar block only marks the moment of greatest eclipse.\nType: total solar
+  eclipse (Saros 136). NASA: magnitude 1.079\, max central duration 6m23s\,
+  path width ~258 km\, greatest-eclipse point ~25.5°N 33.2°E\, Sun altitu
+ de ~82°.\n🌍 Visibility: the totality path crosses northern Africa (Cam
+ bridge)\; see the NASA eclipse map for the partial-eclipse zone.\n⚠️ O
+ utside totality\, always use solar filters/eclipse glasses meeting ISO 123
+ 12-2. Ordinary sunglasses do NOT protect your eyes.\nThe same-day New Moon
+  is the largest of 2027 (about 357\,387 km\, moonblink).\n\n🔗 Sources: 
+ https://eclipse.gsfc.nasa.gov/OH/OH2027.html https://www.cambridge.org/tur
+ nleft/pages/whats_up_tonight/calendar2027 https://moonblink.info/Eclipse/a
+ stro/table/2027\nData status: Verified against official source | verified 
+ 2026-12-14
+CATEGORIES:solar_eclipse_total
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐⭐☀️🕶️🌍 Total Solar Eclipse (Greatest) [Regi
+ onal] [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐⭐☀️🕶️🌍 Total Solar Eclipse (Greatest) [Regi
+ onal] [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270807-135@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270807T172700Z
+DTEND:20270807T175700Z
+SUMMARY:📆 Beginning of Autumn
+DESCRIPTION:Beginning of Autumn (立秋): Beijing Aug 8 01:27 (UTC 08-07 17
+ :27). The Sun reaches ecliptic longitude 135°\; one of the 24 Chinese sol
+ ar terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources
+ : https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status:
+  Verified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270809@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270809T045400Z
+DTEND:20270809T052400Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Aug 9 04:54 UTC | Beijing Aug 9 12:54.\nFirst qu
+ arter: Moon is up in the evening\; the first half of the night is moonlit.
+ \n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nDat
+ a status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-PER-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270813T080000Z
+DTEND:20270813T100000Z
+SUMMARY:⭐⭐🌠👀 Perseids Peak [Conditions apply]
+DESCRIPTION:Peak: Aug 13 08:00 UTC–10:00 UTC | Beijing Aug 13 16:00–18:
+ 00 (daytime). Active Jul 17 – Aug 24\, ZHR 110+.\nThe Moon lies between 
+ first quarter and full\, so the moon-free window is short. Mid-northern la
+ titudes are best\; watch the nights around the peak.\n\n🔗 Sources: http
+ s://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified against
+  official source | verified 2026-12-14\n\nObserving note: actual counts de
+ pend on moonlight\, weather\, light pollution\, and radiant altitude. ZHR 
+ is an idealized zenithal hourly rate\, not the number an observer will nec
+ essarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🌠👀 Perseids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🌠👀 Perseids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270817-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270817T052400Z
+DTEND:20270817T090300Z
+SUMMARY:🌕🌍 Penumbral Lunar Eclipse [Regional] [Conditions apply]
+DESCRIPTION:Penumbral phase: Aug 17 05:24 UTC to Aug 17 09:03 UTC\; greates
+ t eclipse Aug 17 07:14 UTC.\nBeijing time: starts Aug 17 13:24\, greatest 
+ Aug 17 15:14\, ends Aug 17 17:03.\nNASA: penumbral magnitude 0.546 (Saros 
+ 148)\; sub-lunar point ~12.0°S 108.0°W.\n🌍 Visibility per Wikipedia: 
+ fully visible over the Americas\, Moon rising over New Zealand and eastern
+  Australia\, setting over Portugal and western Africa.\n🌍 Mainland Chin
+ a: the eclipse falls in the Beijing afternoon\, before moonrise\, so it is
+  not visible there (inferred from timing).\n\n🔗 Sources: https://eclips
+ e.gsfc.nasa.gov/OH/OH2027.html https://en.wikipedia.com/wiki/August_2027_l
+ unar_eclipse\nData status: Verified against official source | verified 202
+ 6-12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 Penumbral Lunar Eclipse [Regional] [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 Penumbral Lunar Eclipse [Regional] [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270823-150@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270823T081400Z
+DTEND:20270823T084400Z
+SUMMARY:📆 End of Heat
+DESCRIPTION:End of Heat (处暑): Beijing Aug 23 16:14 (UTC 08-23 08:14). T
+ he Sun reaches ecliptic longitude 150°\; one of the 24 Chinese solar term
+ s.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https
+ ://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifi
+ ed against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270825@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270825T022700Z
+DTEND:20270825T025700Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Aug 25 02:27 UTC | Beijing Aug 25 10:27.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270831@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270831T174100Z
+DTEND:20270831T181100Z
+SUMMARY:🌑 New Moon (Black Moon) [Conditions apply]
+DESCRIPTION:New Moon: Aug 31 17:41 UTC | Beijing Sep 1 01:41.\nDark skies a
+ round New Moon are best for faint objects and the Milky Way.\n'Black Moon'
+  is a calendar term: by UTC dates this is the second New Moon of August\; 
+ the Moon itself is no different.\n\n🔗 Sources: https://eclipse.gsfc.nas
+ a.gov/phase/phases2001.html https://starwalk.space/en/news/astronomical-ev
+ ents-calendar-2027 https://starwalk.space/en/news/astronomical-events-cale
+ ndar-2027\nData status: Verified against official source | verified 2026-1
+ 2-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon (Black Moon) [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-AUR-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270901T153000Z
+DTEND:20270901T163000Z
+SUMMARY:🌠👀 Aurigids Peak [Conditions apply]
+DESCRIPTION:Peak: Sep 1 15:30 UTC | Beijing Sep 1 23:30. Active Aug 28 – 
+ Sep 5\, ZHR ~6. New Moon (Aug 31) means no moonlight.\nOutbursts with ZHR 
+ 30–50 occurred in 1935\, 1986\, 1994 and 2019\; IMO has no special predi
+ ction for 2027.\n\n🔗 Sources: https://imo.net/files/meteor-shower/cal20
+ 27.pdf\nData status: Verified against official source | verified 2026-12-1
+ 4\n\nObserving note: actual counts depend on moonlight\, weather\, light p
+ ollution\, and radiant altitude. ZHR is an idealized zenithal hourly rate\
+ , not the number an observer will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Aurigids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Aurigids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270907@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270907T183100Z
+DTEND:20270907T190100Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Sep 7 18:31 UTC | Beijing Sep 8 02:31.\nFirst qu
+ arter: Moon is up in the evening\; the first half of the night is moonlit.
+ \n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nDat
+ a status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270907-165@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270907T202800Z
+DTEND:20270907T205800Z
+SUMMARY:📆 White Dew
+DESCRIPTION:White Dew (白露): Beijing Sep 8 04:28 (UTC 09-07 20:28). The 
+ Sun reaches ecliptic longitude 165°\; one of the 24 Chinese solar terms.\
+ nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https://
+ eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified 
+ against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270915@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270915T230400Z
+DTEND:20270915T233400Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Sep 15 23:04 UTC | Beijing Sep 16 07:04.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270923-180@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270923T060200Z
+DTEND:20270923T063200Z
+SUMMARY:⭐📆☀️🌍 Autumn Equinox [Conditions apply]
+DESCRIPTION:Autumn Equinox (秋分): Beijing Sep 23 14:02 (UTC 09-23 06:02)
+ . The Sun reaches ecliptic longitude 180°\; one of the 24 Chinese solar t
+ erms.\nThe Sun crosses the celestial equator heading south: astronomical a
+ utumn in the north\, spring in the south\; day and night are roughly equal
+ .\nTime source: NAOJ 2027 almanac (JST converted)\; matches the U.S. Naval
+  Observatory.\n\n🔗 Sources: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/
+ rekiyou272.html https://weather.gov/media/ind/seasons.pdf\nData status: Ve
+ rified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Autumn Equinox [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Autumn Equinox [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270923@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270923T102000Z
+DTEND:20270923T105000Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Sep 23 10:20 UTC | Beijing Sep 23 18:20.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MER-GEE-20270924@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270924T215903Z
+DTEND:20270924T225903Z
+SUMMARY:⭐🪐📐🌅 Mercury Greatest Eastern Elongation (26°16′) [Co
+ nditions apply]
+DESCRIPTION:Mercury Greatest Eastern Elongation: about Beijing Sep 25 07h\,
+  26°16′ from the Sun (NAOJ).\nLook low in the west after sunset. Mercur
+ y stays near the Sun and needs a clear low horizon.\n\n🔗 Sources: https
+ ://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027
+  https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027
+  https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&yea
+ r=2027\nData status: Verified against official source | verified 2026-12-1
+ 4\n\nAudit note: Skyfield 1.55 + JPL DE440. Greatest elongation recomputed
+  as the maximum geocentric apparent planet–Sun angular separation. Recom
+ puted time: 2027-09-24 21:59:03.062 UTC (Beijing Sep 25 05:59)\; It differ
+ s from the source-table time by -60.9 minutes (calculation minus source). 
+ The source definitions differ\; this event uses the explicit geometric def
+ inition above and the discrepancy is retained for review. Original value: 
+ 2027-09-24 23:00:00 UTC.
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Mercury Greatest Eastern Elongation (26°16′)
+  [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 Mercury Greatest Eastern Elongation (26°16′)
+  [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270930@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270930T023600Z
+DTEND:20270930T030600Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Sep 30 02:36 UTC | Beijing Sep 30 10:36.\nDark skies 
+ around New Moon are best for faint objects and the Milky Way.\n\n🔗 Sour
+ ces: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Ver
+ ified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271007@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271007T114700Z
+DTEND:20271007T121700Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Oct 7 11:47 UTC | Beijing Oct 7 19:47.\nFirst qu
+ arter: Moon is up in the evening\; the first half of the night is moonlit.
+ \n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nDat
+ a status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271008-195@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271008T121700Z
+DTEND:20271008T124700Z
+SUMMARY:📆 Cold Dew
+DESCRIPTION:Cold Dew (寒露): Beijing Oct 8 20:17 (UTC 10-08 12:17). The S
+ un reaches ecliptic longitude 195°\; one of the 24 Chinese solar terms.\n
+ Time source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https://e
+ co.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified a
+ gainst official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-DRA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271009T070000Z
+DTEND:20271009T080000Z
+SUMMARY:🌠👀 Draconids Peak [Conditions apply]
+DESCRIPTION:Peak: Oct 9 07:00 UTC | Beijing Oct 9 15:00. Active Oct 6–10\
+ , ZHR ~5 (uncertain).\n⚠️ The waxing Moon (first quarter Oct 7) hurts 
+ evening observing. IMO has no enhancement prediction for 2027 and advises 
+ recording background activity ~24 h around the node.\n\n🔗 Sources: http
+ s://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified against
+  official source | verified 2026-12-14\n\nObserving note: actual counts de
+ pend on moonlight\, weather\, light pollution\, and radiant altitude. ZHR 
+ is an idealized zenithal hourly rate\, not the number an observer will nec
+ essarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Draconids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Draconids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271015@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271015T134700Z
+DTEND:20271015T141700Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Oct 15 13:47 UTC | Beijing Oct 15 21:47.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-SAT-OPP-20271018@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271018T003600Z
+DTEND:20271018T013600Z
+SUMMARY:⭐🪐📐🔭 Saturn at Opposition [Equipment guide]
+DESCRIPTION:Saturn at opposition: Beijing Oct 18 08:36 (NAOJ).\nUp all nigh
+ t in Pisces at about magnitude 0.1\; naked eye\, and a telescope shows the
+  rings and perhaps Titan (Star Walk).\n\n🔗 Sources: https://eco.mtk.nao
+ .ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027 https://eco.m
+ tk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027 https://eco.m
+ tk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&year=2027\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🔭 Saturn at Opposition [Equipment guide]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🔭 Saturn at Opposition [Equipment guide]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-ORI-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:🌠👀 Orionids Peak [Conditions apply]
+DESCRIPTION:Peak date: Oct 22 (IMO gives date only). Active Oct 2 – Nov 7
+ \, ZHR ~20.\n⚠️ Around last quarter (Oct 22 17:29 UT) the bright wanin
+ g Moon in Gemini interferes with the late-night hours.\n\n🔗 Sources: ht
+ tps://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified again
+ st official source | verified 2026-12-14\n\nObserving note: actual counts 
+ depend on moonlight\, weather\, light pollution\, and radiant altitude. ZH
+ R is an idealized zenithal hourly rate\, not the number an observer will n
+ ecessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Orionids Peak [Conditions apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271022@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271022T172900Z
+DTEND:20271022T175900Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Oct 22 17:29 UTC | Beijing Oct 23 01:29.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-15P-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:🌠🔭 15P/Finlay Dust-trail Encounter (predicted) [Conditions ap
+ ply]
+DESCRIPTION:Maslov predictions cited by IMO: Earth may meet five dust trail
+ s of 15P/Finlay with ZHR up to several dozen\, but estimates are very roug
+ h and likely several times lower than in 2021.\nUT times: Oct 23 02:27 (19
+ 60 trail\, several dozen)\, 10:09 (1947\, 5–10)\, 15:34 (1953\, several 
+ dozen)\, 23:56 (1947\, several dozen)\; Oct 24 05:20 (1967\, 5–10).\nRad
+ iant: RA 256°\, Dec -38° (about 3° east of μ Scorpii)\, very slow mete
+ ors (16 km/s)\; best from the southern hemisphere in the evening.\n⚠️ 
+ Model prediction only\; activity is not guaranteed.\n\n🔗 Sources: https
+ ://imo.net/files/meteor-shower/cal2027.pdf\nData status: Model prediction 
+ (not guaranteed) | verified 2026-12-14\n\nObserving note: actual counts de
+ pend on moonlight\, weather\, light pollution\, and radiant altitude. ZHR 
+ is an idealized zenithal hourly rate\, not the number an observer will nec
+ essarily see per hour.
+CATEGORIES:meteor_encounter_predicted
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠🔭 15P/Finlay Dust-trail Encounter (predicted) [Condition
+ s apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271023-210@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271023T153300Z
+DTEND:20271023T160300Z
+SUMMARY:📆 Frost's Descent
+DESCRIPTION:Frost's Descent (霜降): Beijing Oct 23 23:33 (UTC 10-23 15:33
+ ). The Sun reaches ecliptic longitude 210°\; one of the 24 Chinese solar 
+ terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: h
+ ttps://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Ve
+ rified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271029@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271029T133600Z
+DTEND:20271029T140600Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Oct 29 13:36 UTC | Beijing Oct 29 21:36.\nDark skies 
+ around New Moon are best for faint objects and the Milky Way.\n\n🔗 Sour
+ ces: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Ver
+ ified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-STA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:🌠👀 Southern Taurids Peak [Conditions apply]
+DESCRIPTION:Main maximum: Nov 6 (date only)\, ZHR 5–10\; a weaker early m
+ aximum near Oct 13 (ZHR ~5). Active Sep 20 – Nov 20.\nMany Taurids are b
+ right and slow\, good for practising visual plotting.\n\n🔗 Sources: htt
+ ps://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified agains
+ t official source | verified 2026-12-14\n\nObserving note: actual counts d
+ epend on moonlight\, weather\, light pollution\, and radiant altitude. ZHR
+  is an idealized zenithal hourly rate\, not the number an observer will ne
+ cessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Southern Taurids Peak [Conditions apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271106@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271106T080000Z
+DTEND:20271106T083000Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Nov 6 08:00 UTC | Beijing Nov 6 16:00.\nFirst qu
+ arter: Moon is up in the evening\; the first half of the night is moonlit.
+ \n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nDat
+ a status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271107-225@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271107T153900Z
+DTEND:20271107T160900Z
+SUMMARY:📆 Beginning of Winter
+DESCRIPTION:Beginning of Winter (立冬): Beijing Nov 7 23:39 (UTC 11-07 15
+ :39). The Sun reaches ecliptic longitude 225°\; one of the 24 Chinese sol
+ ar terms.\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources
+ : https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status:
+  Verified against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-NTA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:🌠👀 Northern Taurids Peak [Conditions apply]
+DESCRIPTION:Peak date: Nov 13 (date only)\, ZHR ~5. Active Oct 20 – Dec 1
+ 0\; the maximum is plateau-like\, lasting ~10 days.\nBetween first quarter
+  and full Moon: moonlight interferes.\n\n🔗 Sources: https://imo.net/fil
+ es/meteor-shower/cal2027.pdf\nData status: Verified against official sourc
+ e | verified 2026-12-14\n\nObserving note: actual counts depend on moonlig
+ ht\, weather\, light pollution\, and radiant altitude. ZHR is an idealized
+  zenithal hourly rate\, not the number an observer will necessarily see pe
+ r hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Northern Taurids Peak [Conditions apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271114@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271114T032600Z
+DTEND:20271114T035600Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Nov 14 03:26 UTC | Beijing Nov 14 11:26.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-LEO-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271118T060000Z
+DTEND:20271118T070000Z
+SUMMARY:⭐🌠👀 Leonids Peak [Conditions apply]
+DESCRIPTION:Peak: Nov 18 06:00 UTC | Beijing Nov 18 14:00. Active Nov 6–3
+ 0\, ZHR ~15+.\nA gibbous Moon interferes. IMO notes a possible rise to ZHR
+  40–50 around Nov 17 22h UT (Beijing Nov 18 06:00)\; this is a predictio
+ n\, not guaranteed.\n\n🔗 Sources: https://imo.net/files/meteor-shower/c
+ al2027.pdf\nData status: Verified against official source | verified 2026-
+ 12-14\n\nObserving note: actual counts depend on moonlight\, weather\, lig
+ ht pollution\, and radiant altitude. ZHR is an idealized zenithal hourly r
+ ate\, not the number an observer will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Leonids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Leonids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271121@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271121T004800Z
+DTEND:20271121T011800Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Nov 21 00:48 UTC | Beijing Nov 21 08:48.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271122-240@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271122T131600Z
+DTEND:20271122T134600Z
+SUMMARY:📆 Minor Snow
+DESCRIPTION:Minor Snow (小雪): Beijing Nov 22 21:16 (UTC 11-22 13:16). Th
+ e Sun reaches ecliptic longitude 240°\; one of the 24 Chinese solar terms
+ .\nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:
+ //eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-MAR-20271125@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271125T013531Z
+DTEND:20271125T023531Z
+SUMMARY:⭐🪐 Venus–Mars Conjunction [Equipment guide] [Conditions appl
+ y]
+DESCRIPTION:Venus meets Mars: Nov 25 (UT)\, about 0.3° apart.\nAfter sunse
+ t on Nov 24–25\; naked eye\, binoculars help\; better from southern lati
+ tudes.\n\n🔗 Sources: https://starwalk.space/en/news/best-astronomical-e
+ vents-2027 https://www.go-astronomy.com/event-calendar.htm https://www.wha
+ tthestar.com/planets\nData status: Cross-checked across secondary sources 
+ (pending ephemeris check) | verified 2026-12-14\n\nAudit note: Skyfield 1.
+ 55 + JPL DE440. Conjunction recomputed at a 0° geocentric apparent eclipt
+ ic-longitude difference. Recomputed time: 2027-11-25 01:35:31.490 UTC (Bei
+ jing Nov 25 09:35)\; The source provided only a UTC date\, so no minute di
+ fference can be compared. The source definitions differ\; this event uses 
+ the explicit geometric definition above and the discrepancy is retained fo
+ r review. Original value: 全天.
+CATEGORIES:conjunction
+URL:https://starwalk.space/en/news/best-astronomical-events-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐 Venus–Mars Conjunction [Equipment guide] [Conditions 
+ apply]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271128@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271128T032400Z
+DTEND:20271128T035400Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Nov 28 03:24 UTC | Beijing Nov 28 11:24.\nDark skies 
+ around New Moon are best for faint objects and the Milky Way.\n\n🔗 Sour
+ ces: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Ver
+ ified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271206@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271206T052200Z
+DTEND:20271206T055200Z
+SUMMARY:🌓 First Quarter [Conditions apply]
+DESCRIPTION:First Quarter: Dec 6 05:22 UTC | Beijing Dec 6 13:22.\nFirst qu
+ arter: Moon is up in the evening\; the first half of the night is moonlit.
+ \n\n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nDat
+ a status: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 First Quarter [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271207-255@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271207T083800Z
+DTEND:20271207T090800Z
+SUMMARY:📆 Major Snow
+DESCRIPTION:Major Snow (大雪): Beijing Dec 7 16:38 (UTC 12-07 08:38). The
+  Sun reaches ecliptic longitude 255°\; one of the 24 Chinese solar terms.
+ \nTime source: NAOJ 2027 almanac (JST converted).\n\n🔗 Sources: https:/
+ /eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\nData status: Verified
+  against official source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271213@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271213T160900Z
+DTEND:20271213T163900Z
+SUMMARY:🌕 Full Moon [Conditions apply]
+DESCRIPTION:Full Moon: Dec 13 16:09 UTC | Beijing Dec 14 00:09.\nBright moo
+ nlight around Full Moon hurts observing of faint objects.\n\n🔗 Sources:
+  https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Verifie
+ d against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 Full Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-GEM-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271214T200000Z
+DTEND:20271214T210000Z
+SUMMARY:⭐🌠👀 Geminids Peak [Conditions apply]
+DESCRIPTION:Peak: centred on Dec 14 20:00 UTC | Beijing Dec 15 04:00 (pre-d
+ awn). Active Dec 4–20\, ZHR ~150.\n⚠️ Full Moon was on Dec 13 and si
+ ts far north on the ecliptic\, severely disturbing visual observing.\n\n
+ 🔗 Sources: https://imo.net/files/meteor-shower/cal2027.pdf\nData status
+ : Verified against official source | verified 2026-12-14\n\nObserving note
+ : actual counts depend on moonlight\, weather\, light pollution\, and radi
+ ant altitude. ZHR is an idealized zenithal hourly rate\, not the number an
+  observer will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Geminids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 Geminids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271220@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271220T091100Z
+DTEND:20271220T094100Z
+SUMMARY:🌗 Last Quarter
+DESCRIPTION:Last Quarter: Dec 20 09:11 UTC | Beijing Dec 20 17:11.\nLast qu
+ arter: Moon rises after midnight\; the first half of the night is dark.\n\
+ n🔗 Sources: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData s
+ tatus: Verified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 Last Quarter
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271222-270@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271222T024200Z
+DTEND:20271222T031200Z
+SUMMARY:⭐📆☀️🌍 Winter Solstice [Conditions apply]
+DESCRIPTION:Winter Solstice (冬至): Beijing Dec 22 10:42 (UTC 12-22 02:42
+ ). The Sun reaches ecliptic longitude 270°\; one of the 24 Chinese solar 
+ terms.\nThe Sun reaches its southernmost point: the shortest day in the no
+ rth\, astronomical winter there and summer in the south.\nTime source: NAO
+ J 2027 almanac (JST converted)\; matches the U.S. Naval Observatory.\n\n
+ 🔗 Sources: https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html h
+ ttps://weather.gov/media/ind/seasons.pdf\nData status: Verified against of
+ ficial source | verified 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Winter Solstice [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 Winter Solstice [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-URS-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271223T040000Z
+DTEND:20271223T050000Z
+SUMMARY:🌠👀 Ursids Peak [Conditions apply]
+DESCRIPTION:Peak: Dec 23 04:00 UTC | Beijing Dec 23 12:00 (daytime). Active
+  Dec 17–26\, ZHR ~10 (occasionally up to 50).\nNo moonlight in 2027\; th
+ e radiant is in the northern sky and highest toward morning.\n\n🔗 Sourc
+ es: https://imo.net/files/meteor-shower/cal2027.pdf\nData status: Verified
+  against official source | verified 2026-12-14\n\nObserving note: actual c
+ ounts depend on moonlight\, weather\, light pollution\, and radiant altitu
+ de. ZHR is an idealized zenithal hourly rate\, not the number an observer 
+ will necessarily see per hour.
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Ursids Peak [Conditions apply]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 Ursids Peak [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271227@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271227T201200Z
+DTEND:20271227T204200Z
+SUMMARY:🌑 New Moon [Conditions apply]
+DESCRIPTION:New Moon: Dec 27 20:12 UTC | Beijing Dec 28 04:12.\nDark skies 
+ around New Moon are best for faint objects and the Milky Way.\n\n🔗 Sour
+ ces: https://eclipse.gsfc.nasa.gov/phase/phases2001.html\nData status: Ver
+ ified against official source | verified 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 New Moon [Conditions apply]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,2333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AstroCal2027//CN//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 星空观测日历 · 日常爱好者版
+X-WR-CALDESC:所有时间以 UTC 存储，日历应用会按设备时区自
+ 动显示。
+BEGIN:VEVENT
+UID:LEGEND-EMOJI-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📖 标题 Emoji 图例，详见备注💡 [区域性] [器材参
+ 考] [视条件]
+DESCRIPTION:本日历标题的 Emoji 含义：\n👀 肉眼可见｜🔭 
+ 需要双筒或望远镜｜🕶️ 需要合格的太阳滤镜（日食）
+ ｜⚠️ 特别注意事项\n🌍 仅部分地区可见｜🌅 黎明或
+ 黄昏观测｜🔗 备注里有来源链接｜💡 有额外说明\n🌑 
+ 朔（新月）｜🌓 上弦｜🌕 望（满月）｜🌗 下弦｜🌙 
+ 月球相关｜☀️ 太阳相关｜🌠 流星雨｜☄️ 彗星或小
+ 行星｜🪐 行星｜✨ 恒星、星团\n📆 二十四节气｜↩️ 
+ 行星留（逆行与顺行转折）｜📐 冲日、大距、近地点等
+ 几何位置｜🚀💥 航天与小天体纪念日\n⭐ 值得关注｜
+ ⭐⭐ 年度重点天象｜⭐⭐⭐ 特别重要、不可错过。星标
+ 由事件的重要性、稀缺性和观测价值综合决定。\n\n🔗 
+ 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\n数
+ 据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:legend
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:LEGEND-TIME-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📖 时间与数据说明，详见备注💡 [区域性] [视条
+ 件]
+DESCRIPTION:有具体时刻的事件，时间按世界协调时（UTC）存
+ 储，手机会自动换算成你设备所在时区的时间；北京时
+ 间 = UTC + 8。\n只写日期的事件（全天事件）按 UTC 日期记
+ 录，在你所在的时区，实际日期可能相差一天。\n每个事
+ 件备注末尾都标有数据来源和状态：官方来源核验、多
+ 来源交叉核对、单一二级来源、模型预测。模型预测不
+ 保证发生。\n日食、月食和各类掩星的可见范围是区域性
+ 的，请以备注里写明的可见地区为准。观看日食必须使
+ 用符合 ISO 12312-2 的专用滤镜。\n\n🔗 来源：https://eco.mtk.
+ nao.ac.jp/koyomi/yoko/2027/rekiyou272.html\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14
+CATEGORIES:legend
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-GWE-20270103@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T175801Z
+DTEND:20270103T185801Z
+SUMMARY:⭐🪐📐🌅 金星西大距（46°57′） [视条件]
+DESCRIPTION:金星西大距：约北京时间 1月4日 03时，与太阳相
+ 距 46°57′（国立天文台 NAOJ）。\n清晨日出前朝东方低空
+ 观测。日出前约 4 小时升起，是金星最佳晨星观测期（Sk
+ y at Night）；星等约 −4.6（Star Walk）。\n\n🔗 来源：https:
+ //eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027 
+ https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027 
+ https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&year
+ =2027\n数据状态：官方来源核验｜核验日期 2026-12-14\n\n复
+ 核备注：Skyfield 1.55 + JPL DE440，按地心视行星—太阳角距
+ 极大值求大距。重算为 2027-01-03 17:58:00.735 UTC（北京时间1
+ 月4日 01:58）；与源表时刻相差 -62.0 分钟（Skyfield 计算值
+ 减源值）。与原来源存在差异，按本次明确的几何定义
+ 更新，具体来源定义差异保留供复核。原值：2027-01-03 19:
+ 00:00 UTC。
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 金星西大距（46°57′） [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 金星西大距（46°57′） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-QUA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270104T032500Z
+DTEND:20270104T042500Z
+SUMMARY:⭐🌠👀 象限仪座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 1月4日 03:25｜北京时间 1月4日 11:25（白
+ 天）。活跃期 12月28日至1月12日，ZHR 约 80（可在 60–200 
+ 之间变化）。\n月光条件极佳。极大期很短，北京时间的
+ 极大时刻在白天，可在极大前后的夜晚观测；IMO 指出极
+ 大后 5–7 天仍可做不受干扰的光学观测。\n\n🔗 来源：h
+ ttps://imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官方来
+ 源核验｜核验日期 2026-12-14\n\n观测提示：实际可见数量
+ 受月光、天气、光害和辐射点高度影响；ZHR 是理想条件
+ 下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 象限仪座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 象限仪座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270105-285@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270105T141000Z
+DTEND:20270105T144000Z
+SUMMARY:📆 小寒
+DESCRIPTION:小寒：北京时间 1月5日 22:10（UTC 01-05 14:10）。太
+ 阳到达黄经 285°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270107@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270107T202400Z
+DTEND:20270107T205400Z
+SUMMARY:🌑 朔（新月），年度最小朔月 [视条件]
+DESCRIPTION:新月：UTC 1月7日 20:24｜北京时间 1月8日 04:24。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n年度最小朔月：新月时月地距离约 406\,521 公
+ 里，是 2027 年最远的一次新月（moonblink）。\n\n🔗 来源
+ ：https://eclipse.gsfc.nasa.gov/phase/phases2001.html https://moonblink.i
+ nfo/Eclipse/astro/table/2027\n数据状态：官方来源核验｜核验
+ 日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月），年度最小朔月 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270115@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270115T203400Z
+DTEND:20270115T210400Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 1月15日 20:34｜北京时间 1月16日 04:34
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270120-300@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270120T073000Z
+DTEND:20270120T080000Z
+SUMMARY:📆 大寒
+DESCRIPTION:大寒：北京时间 1月20日 15:30（UTC 01-20 07:30）。
+ 太阳到达黄经 300°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270122@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270122T121700Z
+DTEND:20270122T124700Z
+SUMMARY:🌕 望（满月），年度最大满月（超级月亮） [视条
+ 件]
+DESCRIPTION:满月：UTC 1月22日 12:17｜北京时间 1月22日 20:17。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n超级月亮
+ ：满月时月亮接近近地点，月地距离约 357\,644 公里，是 
+ 2027 年最近的一次满月。\n\n🔗 来源：https://eclipse.gsfc.nas
+ a.gov/phase/phases2001.html https://moonblink.info/Eclipse/astro/table/202
+ 7 https://starwalk.space/en/news/astronomical-events-calendar-2027\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月），年度最大满月（超级月亮） [
+ 视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270129@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270129T105500Z
+DTEND:20270129T112500Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 1月29日 10:55｜北京时间 1月29日 18:55
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270204-315@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270204T014600Z
+DTEND:20270204T021600Z
+SUMMARY:📆 立春
+DESCRIPTION:立春：北京时间 2月4日 09:46（UTC 02-04 01:46）。太
+ 阳到达黄经 315°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270206-SE-A@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270206T160000Z
+DTEND:20270206T170000Z
+SUMMARY:⭐⭐☀️🕶️🌍 日环食（最大食） [区域性] [视
+ 条件]
+DESCRIPTION:最大食：UTC 2月6日 16:00｜北京时间 2月7日 00:00。
+ 日历时段仅标记最大食时刻。\n类型：日环食（Saros 131）
+ 。NASA：食分 0.928，中心食最长约 7分51秒，食带宽约 282 
+ 公里，最大食点约南纬 31.3°、西经 48.5°。\n🌍 可见地
+ 区：环食带位于南美洲（Cambridge 天文台科普页）；环食
+ 带以外只能看到偏食或完全看不到，具体范围以 NASA 日
+ 食地图为准。\n⚠️ 观看日食必须使用符合 ISO 12312-2 标
+ 准的专用日食眼镜或太阳滤镜。普通墨镜不能保护眼睛
+ 。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/OH/OH2027.html https://
+ www.cambridge.org/turnleft/pages/whats_up_tonight/calendar2027\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_eclipse_annular
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐☀️🕶️🌍 日环食（最大食） [区域性] [
+ 视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐☀️🕶️🌍 日环食（最大食） [区域性] [
+ 视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-JUP-OPP-20270211@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270211T002900Z
+DTEND:20270211T012900Z
+SUMMARY:⭐🪐📐👀 木星冲日 [器材参考]
+DESCRIPTION:木星冲日：北京时间 2月11日 08:29（国立天文台 N
+ AOJ）。\n整夜可见，位于狮子座，约 −2.6 等；肉眼可见
+ ，小望远镜可看云带和四颗大卫星（Star Walk）。\n\n🔗 
+ 来源：https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?l
+ st=8&year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en
+ .cgi?year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en
+ .cgi?lst=1&year=2027\n数据状态：官方来源核验｜核验日期 202
+ 6-12-14
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐👀 木星冲日 [器材参考]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐👀 木星冲日 [器材参考]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270214@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270214T075800Z
+DTEND:20270214T082800Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 2月14日 07:58｜北京时间 2月14日 15:58
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270218-330@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270218T213300Z
+DTEND:20270218T220300Z
+SUMMARY:📆 雨水
+DESCRIPTION:雨水：北京时间 2月19日 05:33（UTC 02-18 21:33）。
+ 太阳到达黄经 330°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MAR-OPP-20270219@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270219T155100Z
+DTEND:20270219T165100Z
+SUMMARY:⭐⭐🪐📐👀 火星冲日 [器材参考]
+DESCRIPTION:火星冲日：北京时间 2月19日 23:51（国立天文台 N
+ AOJ）。\n整夜可见，位于狮子座，约 −1.2 等；2月20日最
+ 接近地球，约 1.014 亿公里，是 2027 年用望远镜看火星的
+ 最好时期之一（Star Walk）。\n\n🔗 来源：https://eco.mtk.nao.
+ ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&year=2027 https://eco.mt
+ k.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?year=2027 https://eco.mt
+ k.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=1&year=2027\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🪐📐👀 火星冲日 [器材参考]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🪐📐👀 火星冲日 [器材参考]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270220-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270220T211200Z
+DTEND:20270221T011300Z
+SUMMARY:⭐🌕👀🌍 半影月食 [区域性] [视条件]
+DESCRIPTION:半影食：UTC 2月20日 21:12 至 UTC 2月21日 01:13；最
+ 大食 UTC 2月20日 23:13。\n北京时间：2月21日 05:12 开始，2
+ 月21日 07:13 最大，2月21日 09:13 结束。\nNASA：半影食分 0.9
+ 27（Saros 143）。半影月食时月亮只是略微变暗，不会出现
+ 明显缺口。\n🌍 可见地区：据 Space.com 为美洲、欧洲、
+ 非洲、亚洲；能否看到取决于食甚前后月亮是否在当地
+ 地平线之上。\n同一天的满月也是超级月亮（Star Walk：202
+ 7 年第二次也是最后一次超级月亮；月地距离约 363\,306 
+ 公里，moonblink）。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/OH
+ /OH2027.html https://www.space.com/33786-lunar-eclipse-guide.html https://
+ starwalk.space/en/news/astronomical-events-calendar-2027 https://moonblink
+ .info/Eclipse/astro/table/2027\n数据状态：官方来源核验｜核验
+ 日期 2026-12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌕👀🌍 半影月食 [区域性] [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌕👀🌍 半影月食 [区域性] [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270228@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270228T051600Z
+DTEND:20270228T054600Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 2月28日 05:16｜北京时间 2月28日 13:16
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270305-345@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270305T194000Z
+DTEND:20270305T201000Z
+SUMMARY:📆 惊蛰
+DESCRIPTION:惊蛰：北京时间 3月6日 03:40（UTC 03-05 19:40）。太
+ 阳到达黄经 345°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270308@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270308T092900Z
+DTEND:20270308T095900Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 3月8日 09:29｜北京时间 3月8日 17:29。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270315@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270315T162500Z
+DTEND:20270315T165500Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 3月15日 16:25｜北京时间 3月16日 00:25
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MER-GWE-20270317@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270317T064959Z
+DTEND:20270317T074959Z
+SUMMARY:⭐🪐📐🌅 水星西大距（27°38′） [视条件]
+DESCRIPTION:水星西大距：约北京时间 3月17日 15时，与太阳
+ 相距 27°38′（国立天文台 NAOJ）。\n清晨日出前朝东方低
+ 空观测。水星离太阳近，需要开阔的低空地平线。\n\n🔗
+  来源：https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?
+ lst=8&year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_e
+ n.cgi?year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_e
+ n.cgi?lst=1&year=2027\n数据状态：官方来源核验｜核验日期 20
+ 26-12-14\n\n复核备注：Skyfield 1.55 + JPL DE440，按地心视行星
+ —太阳角距极大值求大距。重算为 2027-03-17 06:49:59.477 UTC
+ （北京时间3月17日 14:49）；与源表时刻相差 -10.0 分钟（S
+ kyfield 计算值减源值）。与原来源存在差异，按本次明确
+ 的几何定义更新，具体来源定义差异保留供复核。原值
+ ：2027-03-17 07:00:00 UTC。
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 水星西大距（27°38′） [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 水星西大距（27°38′） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270320-0@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270320T202500Z
+DTEND:20270320T205500Z
+SUMMARY:⭐📆☀️🌍 春分 [视条件]
+DESCRIPTION:春分：北京时间 3月21日 04:25（UTC 03-20 20:25）。
+ 太阳到达黄经 0°，二十四节气之一。\n太阳直射点跨过
+ 赤道向北：北半球进入天文学上的春天，南半球进入秋
+ 天，昼夜长短大致相等。\n时刻来源：日本国立天文台 NA
+ OJ 2027 年历要项（日本标准时间换算），与美国海军天文
+ 台时刻一致。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/
+ 2027/rekiyou272.html https://weather.gov/media/ind/seasons.pdf\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 春分 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 春分 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270322@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270322T104400Z
+DTEND:20270322T111400Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 3月22日 10:44｜北京时间 3月22日 18:44。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来源
+ ：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：官
+ 方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270330@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270330T005400Z
+DTEND:20270330T012400Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 3月30日 00:54｜北京时间 3月30日 08:54
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-252P-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:🌠🔭 252P/LINEAR 尘埃彗尾遭遇（预测） [视条件]
+DESCRIPTION:IMO 引用的模型预测：1984年尘埃彗尾，Maslov 预测
+  4月2日 02:55 UT，Vaubaillon 预测 4月1日 19:39 UT；Maslov 估计 Z
+ HR 约 10–20。\nVaubaillon 提示该尘埃彗尾较紊乱，遭遇可
+ 能出现在 3月31日至4月2日之间，建议在辐射点在地平线
+ 以上的所有时段检查活动。\n辐射点：赤经 76°，赤纬 -12
+ °（猎户座β东南偏南约 4°）。另一较弱遭遇（1963/1968年
+ 尘埃）：3月31日 14–16h UT，密度很低。\n⚠️ 这是模型
+ 预测，不保证发生。\n\n🔗 来源：https://imo.net/files/meteor-
+ shower/cal2027.pdf\n数据状态：模型预测（不保证发生）｜核
+ 验日期 2026-12-14\n\n观测提示：实际可见数量受月光、天
+ 气、光害和辐射点高度影响；ZHR 是理想条件下的天顶每
+ 时率，不代表实际每小时可见数。
+CATEGORIES:meteor_encounter_predicted
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠🔭 252P/LINEAR 尘埃彗尾遭遇（预测） [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270405-15@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270405T001700Z
+DTEND:20270405T004700Z
+SUMMARY:📆 清明
+DESCRIPTION:清明：北京时间 4月5日 08:17（UTC 04-05 00:17）。太
+ 阳到达黄经 15°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270406@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270406T235100Z
+DTEND:20270407T002100Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 4月6日 23:51｜北京时间 4月7日 07:51。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270413@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270413T225700Z
+DTEND:20270413T232700Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 4月13日 22:57｜北京时间 4月14日 06:57
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270420-30@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270420T071800Z
+DTEND:20270420T074800Z
+SUMMARY:📆 谷雨
+DESCRIPTION:谷雨：北京时间 4月20日 15:18（UTC 04-20 07:18）。
+ 太阳到达黄经 30°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270420@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270420T222700Z
+DTEND:20270420T225700Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 4月20日 22:27｜北京时间 4月21日 06:27。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来源
+ ：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：官
+ 方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-LYR-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270423T014000Z
+DTEND:20270423T024000Z
+SUMMARY:🌠👀 天琴座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 4月23日 01:40｜北京时间 4月23日 09:40。
+ 活跃期 4月14–30日，ZHR 约 18。\n⚠️ 极大前三天是满月
+ （4月20日），月光很亮，是 2027 年条件最差的主要流星
+ 雨。\n\n🔗 来源：https://imo.net/files/meteor-shower/cal2027.pdf\n
+ 数据状态：官方来源核验｜核验日期 2026-12-14\n\n观测提
+ 示：实际可见数量受月光、天气、光害和辐射点高度影
+ 响；ZHR 是理想条件下的天顶每时率，不代表实际每小时
+ 可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 天琴座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 天琴座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270428@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270428T201800Z
+DTEND:20270428T204800Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 4月28日 20:18｜北京时间 4月29日 04:18
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270505-45@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270505T172500Z
+DTEND:20270505T175500Z
+SUMMARY:📆 立夏
+DESCRIPTION:立夏：北京时间 5月6日 01:25（UTC 05-05 17:25）。太
+ 阳到达黄经 45°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-ETA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270506T090000Z
+DTEND:20270506T100000Z
+SUMMARY:⭐🌠👀 宝瓶座η流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 5月6日 09:00｜北京时间 5月6日 17:00。活
+ 跃期 4月19日至5月28日，ZHR 约 50（40–80+）。\n流星只在
+ 黎明前几小时可见，纬度越低条件越好（IMO：北纬 40° 
+ 以南较有利）。2027 年极大期无月光干扰。\n\n🔗 来源：
+ https://imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官方来
+ 源核验｜核验日期 2026-12-14\n\n观测提示：实际可见数量
+ 受月光、天气、光害和辐射点高度影响；ZHR 是理想条件
+ 下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 宝瓶座η流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 宝瓶座η流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270506@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270506T105800Z
+DTEND:20270506T112800Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 5月6日 10:58｜北京时间 5月6日 18:58。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-SAT-20270507@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270507T184804Z
+DTEND:20270507T194804Z
+SUMMARY:🪐🌅 金星合土星 [器材参考] [视条件]
+DESCRIPTION:金星与土星相会：5月7日（UTC），在双鱼座相距
+ 约 0.6°（Star Walk），金星（约 −3.9 等）比土星（约 0.7 
+ 等）亮得多，可当作找土星的向导。\n日出前观测（5月7
+ –8日），双筒望远镜有帮助；南半球和热带地区条件最
+ 好。\n\n🔗 来源：https://starwalk.space/en/news/astronomical-events
+ -calendar-2027\n数据状态：多来源交叉核对（待官方星历复
+ 核）｜核验日期 2026-12-14\n\n复核备注：Skyfield 1.55 + JPL DE4
+ 40，按地心视黄经差 0° 求合相。重算为 2027-05-07 18:48:03.9
+ 23 UTC（北京时间5月8日 02:48）；原始记录只给 UTC 日期，
+ 没有精确源时刻，不能比较分钟差。与原来源存在差异
+ ，按本次明确的几何定义更新，具体来源定义差异保留
+ 供复核。原值：全天。
+CATEGORIES:conjunction
+URL:https://starwalk.space/en/news/astronomical-events-calendar-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🪐🌅 金星合土星 [器材参考] [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270513@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270513T044400Z
+DTEND:20270513T051400Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 5月13日 04:44｜北京时间 5月13日 12:44
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270520@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270520T105900Z
+DTEND:20270520T112900Z
+SUMMARY:🌕 望（满月）（季节性蓝月） [视条件]
+DESCRIPTION:满月：UTC 5月20日 10:59｜北京时间 5月20日 18:59。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n季节性蓝
+ 月：这是春分到夏至之间四次满月中的第三次。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html https://starw
+ alk.space/en/news/astronomical-events-calendar-2027 https://starwalk.space
+ /en/news/astronomical-events-calendar-2027\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月）（季节性蓝月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270521-60@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270521T061800Z
+DTEND:20270521T064800Z
+SUMMARY:📆 小满
+DESCRIPTION:小满：北京时间 5月21日 14:18（UTC 05-21 06:18）。
+ 太阳到达黄经 60°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270528@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270528T135800Z
+DTEND:20270528T142800Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 5月28日 13:58｜北京时间 5月28日 21:58
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270604@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270604T194000Z
+DTEND:20270604T201000Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 6月4日 19:40｜北京时间 6月5日 03:40。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270605-75@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270605T212600Z
+DTEND:20270605T215600Z
+SUMMARY:📆 芒种
+DESCRIPTION:芒种：北京时间 6月6日 05:26（UTC 06-05 21:26）。太
+ 阳到达黄经 75°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270611@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270611T105600Z
+DTEND:20270611T112600Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 6月11日 10:56｜北京时间 6月11日 18:56
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270619@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270619T004400Z
+DTEND:20270619T011400Z
+SUMMARY:🌕 望（满月）（微月） [视条件]
+DESCRIPTION:满月：UTC 6月19日 00:44｜北京时间 6月19日 08:44。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n微月：满
+ 月时月亮接近远地点，月地距离约 401\,951 公里，看起来
+ 略小。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.
+ html https://moonblink.info/Eclipse/astro/table/2027 https://starwalk.spac
+ e/en/news/astronomical-events-calendar-2027\n数据状态：官方来源
+ 核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月）（微月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270621-90@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270621T141100Z
+DTEND:20270621T144100Z
+SUMMARY:⭐📆☀️🌍 夏至 [视条件]
+DESCRIPTION:夏至：北京时间 6月21日 22:11（UTC 06-21 14:11）。
+ 太阳到达黄经 90°，二十四节气之一。\n太阳到达最北端
+ ：北半球白昼最长，进入天文学上的夏天；南半球则是
+ 冬天。\n时刻来源：日本国立天文台 NAOJ 2027 年历要项（
+ 日本标准时间换算），与美国海军天文台时刻一致。\n\n
+ 🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html h
+ ttps://weather.gov/media/ind/seasons.pdf\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 夏至 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 夏至 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270627@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270627T045400Z
+DTEND:20270627T052400Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 6月27日 04:54｜北京时间 6月27日 12:54
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270704@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270704T030200Z
+DTEND:20270704T033200Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 7月4日 03:02｜北京时间 7月4日 11:02。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270707-105@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270707T073700Z
+DTEND:20270707T080700Z
+SUMMARY:📆 小暑
+DESCRIPTION:小暑：北京时间 7月7日 15:37（UTC 07-07 07:37）。太
+ 阳到达黄经 105°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270710@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270710T183900Z
+DTEND:20270710T190900Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 7月10日 18:39｜北京时间 7月11日 02:39
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270718-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270718T155700Z
+DTEND:20270718T160900Z
+SUMMARY:🌕🌍 半影月食（极浅） [区域性] [视条件]
+DESCRIPTION:半影食：UTC 7月18日 15:57 至 UTC 7月18日 16:09；最
+ 大食 UTC 7月18日 16:03。\n北京时间：7月18日 23:57 开始，7
+ 月19日 00:03 最大，7月19日 00:09 结束。\nNASA：半影食分仅 
+ 0.0014（Saros 110），月亮几乎没有进入半影，肉眼无法察
+ 觉。收录供记录参考。\n月亮位于天顶的位置约南纬 22.0
+ °、东经 121.0°。\n同日满月是 2027 年最小的满月（月地
+ 距离约 405\,973 公里，moonblink）。\n\n🔗 来源：https://eclip
+ se.gsfc.nasa.gov/OH/OH2027.html https://moonblink.info/Eclipse/astro/table
+ /2027\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 半影月食（极浅） [区域性] [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 半影月食（极浅） [区域性] [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270723-120@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270723T010500Z
+DTEND:20270723T013500Z
+SUMMARY:📆 大暑
+DESCRIPTION:大暑：北京时间 7月23日 09:05（UTC 07-23 01:05）。
+ 太阳到达黄经 120°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270726@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270726T165500Z
+DTEND:20270726T172500Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 7月26日 16:55｜北京时间 7月27日 00:55
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-SDA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:🌠👀 南宝瓶座δ流星雨极大期 [视条件]
+DESCRIPTION:极大日期：7月31日（IMO 只给日期）。活跃期 7月
+ 12日至8月23日，ZHR 约 25。南半球更有利；同期还有摩羯
+ 座α流星雨（ZHR 约 5）。\n2027 年极大期无月光干扰。\n\n
+ 🔗 来源：https://imo.net/files/meteor-shower/cal2027.pdf\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14\n\n观测提示：实
+ 际可见数量受月光、天气、光害和辐射点高度影响；ZHR 
+ 是理想条件下的天顶每时率，不代表实际每小时可见数
+ 。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 南宝瓶座δ流星雨极大期 [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270802-SE-T@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270802T100700Z
+DTEND:20270802T110700Z
+SUMMARY:⭐⭐⭐☀️🕶️🌍 日全食（最大食） [区域性] [
+ 视条件]
+DESCRIPTION:最大食：UTC 8月2日 10:07｜北京时间 8月2日 18:07。
+ 日历时段仅标记最大食时刻。\n类型：日全食（Saros 136）
+ 。NASA：食分 1.079，中心食最长约 6分23秒，食带宽约 258 
+ 公里，最大食点约北纬 25.5°、东经 33.2°，太阳高度约 82
+ °。\n🌍 可见地区：全食带横跨北非（Cambridge 天文台科
+ 普页）；全食带以外的偏食范围以 NASA 日食地图为准。\n
+ ⚠️ 全食阶段之外必须全程使用符合 ISO 12312-2 的专用日
+ 食眼镜或太阳滤镜；普通墨镜不能保护眼睛。\n同日新月
+ 是 2027 年最大的新月（月地距离约 357\,387 公里，moonblink
+ ）。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/OH/OH2027.html https
+ ://www.cambridge.org/turnleft/pages/whats_up_tonight/calendar2027 https://
+ moonblink.info/Eclipse/astro/table/2027\n数据状态：官方来源核验
+ ｜核验日期 2026-12-14
+CATEGORIES:solar_eclipse_total
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐⭐☀️🕶️🌍 日全食（最大食） [区域性]
+  [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐⭐☀️🕶️🌍 日全食（最大食） [区域性]
+  [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270807-135@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270807T172700Z
+DTEND:20270807T175700Z
+SUMMARY:📆 立秋
+DESCRIPTION:立秋：北京时间 8月8日 01:27（UTC 08-07 17:27）。太
+ 阳到达黄经 135°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270809@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270809T045400Z
+DTEND:20270809T052400Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 8月9日 04:54｜北京时间 8月9日 12:54。
+ \n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-PER-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270813T080000Z
+DTEND:20270813T100000Z
+SUMMARY:⭐⭐🌠👀 英仙座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 8月13日 08:00–10时｜北京时间 8月13日 1
+ 6:00–18:00（白天）。活跃期 7月17日至8月24日，ZHR 110+。\n
+ 月亮在上弦与满月之间，无月光的时段较短。北纬中纬
+ 度最适合观测；建议观测极大前后的夜晚。\n\n🔗 来源
+ ：https://imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官方
+ 来源核验｜核验日期 2026-12-14\n\n观测提示：实际可见数
+ 量受月光、天气、光害和辐射点高度影响；ZHR 是理想条
+ 件下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🌠👀 英仙座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐⭐🌠👀 英仙座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ECL-20270817-LE-N@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270817T052400Z
+DTEND:20270817T090300Z
+SUMMARY:🌕🌍 半影月食 [区域性] [视条件]
+DESCRIPTION:半影食：UTC 8月17日 05:24 至 UTC 8月17日 09:03；最
+ 大食 UTC 8月17日 07:14。\n北京时间：8月17日 13:24 开始，8
+ 月17日 15:14 最大，8月17日 17:03 结束。\nNASA：半影食分 0.5
+ 46（Saros 148），月亮位于天顶的位置约南纬 12.0°、西经 1
+ 08.0°。\n🌍 可见地区：据 Wikipedia，整个过程在美洲可见
+ ，新西兰和澳大利亚东部月出时可见，葡萄牙和西非月
+ 落时可见。\n🌍 中国大陆：食甚在北京时间下午，月亮
+ 尚未升起，不可见（据时刻推算）。\n\n🔗 来源：https://
+ eclipse.gsfc.nasa.gov/OH/OH2027.html https://en.wikipedia.com/wiki/August_
+ 2027_lunar_eclipse\n数据状态：官方来源核验｜核验日期 2026-
+ 12-14
+CATEGORIES:lunar_eclipse_penumbral
+URL:https://eclipse.gsfc.nasa.gov/OH/OH2027.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 半影月食 [区域性] [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕🌍 半影月食 [区域性] [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270823-150@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270823T081400Z
+DTEND:20270823T084400Z
+SUMMARY:📆 处暑
+DESCRIPTION:处暑：北京时间 8月23日 16:14（UTC 08-23 08:14）。
+ 太阳到达黄经 150°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270825@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270825T022700Z
+DTEND:20270825T025700Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 8月25日 02:27｜北京时间 8月25日 10:27
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270831@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270831T174100Z
+DTEND:20270831T181100Z
+SUMMARY:🌑 朔（新月）（黑月） [视条件]
+DESCRIPTION:新月：UTC 8月31日 17:41｜北京时间 9月1日 01:41。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n“黑月”是日历说法：按 UTC 日期，这是 8 月
+ 的第二次新月；月亮本身与其他新月没有区别。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html https://starw
+ alk.space/en/news/astronomical-events-calendar-2027 https://starwalk.space
+ /en/news/astronomical-events-calendar-2027\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月）（黑月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-AUR-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270901T153000Z
+DTEND:20270901T163000Z
+SUMMARY:🌠👀 御夫座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 9月1日 15:30｜北京时间 9月1日 23:30。活
+ 跃期 8月28日至9月5日，ZHR 约 6。新月（8月31日）前后无
+ 月光。\n该流星雨曾在 1935、1986、1994、2019 年出现 ZHR 30
+ –50 的爆发；IMO 对 2027 年没有特殊预测。\n\n🔗 来源：h
+ ttps://imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官方来
+ 源核验｜核验日期 2026-12-14\n\n观测提示：实际可见数量
+ 受月光、天气、光害和辐射点高度影响；ZHR 是理想条件
+ 下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 御夫座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 御夫座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270907@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270907T183100Z
+DTEND:20270907T190100Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 9月7日 18:31｜北京时间 9月8日 02:31。
+ \n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270907-165@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270907T202800Z
+DTEND:20270907T205800Z
+SUMMARY:📆 白露
+DESCRIPTION:白露：北京时间 9月8日 04:28（UTC 09-07 20:28）。太
+ 阳到达黄经 165°，二十四节气之一。\n时刻来源：日本国
+ 立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京时
+ 间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/reki
+ you272.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270915@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270915T230400Z
+DTEND:20270915T233400Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 9月15日 23:04｜北京时间 9月16日 07:04。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来源
+ ：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：官
+ 方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20270923-180@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270923T060200Z
+DTEND:20270923T063200Z
+SUMMARY:⭐📆☀️🌍 秋分 [视条件]
+DESCRIPTION:秋分：北京时间 9月23日 14:02（UTC 09-23 06:02）。
+ 太阳到达黄经 180°，二十四节气之一。\n太阳直射点跨过
+ 赤道向南：北半球进入天文学上的秋天，南半球进入春
+ 天，昼夜长短大致相等。\n时刻来源：日本国立天文台 NA
+ OJ 2027 年历要项（日本标准时间换算），与美国海军天文
+ 台时刻一致。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/
+ 2027/rekiyou272.html https://weather.gov/media/ind/seasons.pdf\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 秋分 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 秋分 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20270923@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270923T102000Z
+DTEND:20270923T105000Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 9月23日 10:20｜北京时间 9月23日 18:20
+ 。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗 
+ 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态
+ ：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-MER-GEE-20270924@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270924T215903Z
+DTEND:20270924T225903Z
+SUMMARY:⭐🪐📐🌅 水星东大距（26°16′） [视条件]
+DESCRIPTION:水星东大距：约北京时间 9月25日 07时，与太阳
+ 相距 26°16′（国立天文台 NAOJ）。\n日落后朝西方低空观
+ 测。水星离太阳近，需要开阔的低空地平线。\n\n🔗 来
+ 源：https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=
+ 8&year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cg
+ i?year=2027 https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cg
+ i?lst=1&year=2027\n数据状态：官方来源核验｜核验日期 2026-1
+ 2-14\n\n复核备注：Skyfield 1.55 + JPL DE440，按地心视行星—
+ 太阳角距极大值求大距。重算为 2027-09-24 21:59:03.062 UTC（
+ 北京时间9月25日 05:59）；与源表时刻相差 -60.9 分钟（Skyf
+ ield 计算值减源值）。与原来源存在差异，按本次明确的
+ 几何定义更新，具体来源定义差异保留供复核。原值：20
+ 27-09-24 23:00:00 UTC。
+CATEGORIES:greatest_elongation
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 水星东大距（26°16′） [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🌅 水星东大距（26°16′） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20270930@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270930T023600Z
+DTEND:20270930T030600Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 9月30日 02:36｜北京时间 9月30日 10:36。\
+ n新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases20
+ 01.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271007@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271007T114700Z
+DTEND:20271007T121700Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 10月7日 11:47｜北京时间 10月7日 19:47
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271008-195@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271008T121700Z
+DTEND:20271008T124700Z
+SUMMARY:📆 寒露
+DESCRIPTION:寒露：北京时间 10月8日 20:17（UTC 10-08 12:17）。
+ 太阳到达黄经 195°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-DRA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271009T070000Z
+DTEND:20271009T080000Z
+SUMMARY:🌠👀 天龙座流星雨（十月）极大期 [视条件]
+DESCRIPTION:极大：UTC 10月9日 07:00｜北京时间 10月9日 15:00。
+ 活跃期 10月6–10日，ZHR 约 5（不确定）。\n⚠️ 上弦月
+ （10月7日）使傍晚观测受影响。IMO 对 2027 年没有增强预
+ 测，建议记录极大前后约 24 小时的背景活动。\n\n🔗 来
+ 源：https://imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官
+ 方来源核验｜核验日期 2026-12-14\n\n观测提示：实际可见
+ 数量受月光、天气、光害和辐射点高度影响；ZHR 是理想
+ 条件下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 天龙座流星雨（十月）极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 天龙座流星雨（十月）极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271015@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271015T134700Z
+DTEND:20271015T141700Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 10月15日 13:47｜北京时间 10月15日 21:47
+ 。\n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来
+ 源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：
+ 官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-SAT-OPP-20271018@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271018T003600Z
+DTEND:20271018T013600Z
+SUMMARY:⭐🪐📐🔭 土星冲日 [器材参考]
+DESCRIPTION:土星冲日：北京时间 10月18日 08:36（国立天文台 
+ NAOJ）。\n整夜可见，位于双鱼座，约 0.1 等；肉眼可见，
+ 用望远镜能看到土星环，也可能看到最大的卫星土卫六
+ （Star Walk）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/cgi-bin/koyo
+ mi/cande/phenomena_en.cgi?lst=8&year=2027 https://eco.mtk.nao.ac.jp/cgi-bi
+ n/koyomi/cande/phenomena_en.cgi?year=2027 https://eco.mtk.nao.ac.jp/cgi-bi
+ n/koyomi/cande/phenomena_en.cgi?lst=1&year=2027\n数据状态：官方来
+ 源核验｜核验日期 2026-12-14
+CATEGORIES:opposition
+URL:https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_en.cgi?lst=8&y
+ ear=2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🔭 土星冲日 [器材参考]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐📐🔭 土星冲日 [器材参考]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-ORI-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:🌠👀 猎户座流星雨极大期 [视条件]
+DESCRIPTION:极大日期：10月22日（IMO 只给日期）。活跃期 10
+ 月2日至11月7日，ZHR 约 20。\n⚠️ 下弦月（10月22日 17:29 U
+ T）前后，明亮的亏月在双子座，会干扰后半夜观测。\n\n
+ 🔗 来源：https://imo.net/files/meteor-shower/cal2027.pdf\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14\n\n观测提示：实
+ 际可见数量受月光、天气、光害和辐射点高度影响；ZHR 
+ 是理想条件下的天顶每时率，不代表实际每小时可见数
+ 。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 猎户座流星雨极大期 [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271022@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271022T172900Z
+DTEND:20271022T175900Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 10月22日 17:29｜北京时间 10月23日 01:2
+ 9。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗
+  来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-15P-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:🌠🔭 15P/Finlay 尘埃彗尾遭遇（预测） [视条件]
+DESCRIPTION:IMO 引用的 Maslov 预测：地球可能遭遇 15P/Finlay 的
+ 五条尘埃彗尾，ZHR 最高可达数十，但预测非常粗略，可
+ 能比 2021 年低数倍。\nUT 时间：10月23日 02:27（1960年，数
+ 十）、10:09（1947年，5–10）、15:34（1953年，数十）、23:56
+ （1947年，数十）；10月24日 05:20（1967年，5–10）。\n辐射
+ 点：赤经 256°，赤纬 -38°（天蝎座μ以东约 3°），流星
+ 极慢（16 km/s）；最佳观测地点为南半球各经度的傍晚。\
+ n⚠️ 这是模型预测，不保证发生。\n\n🔗 来源：https://i
+ mo.net/files/meteor-shower/cal2027.pdf\n数据状态：模型预测（不
+ 保证发生）｜核验日期 2026-12-14\n\n观测提示：实际可见
+ 数量受月光、天气、光害和辐射点高度影响；ZHR 是理想
+ 条件下的天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_encounter_predicted
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠🔭 15P/Finlay 尘埃彗尾遭遇（预测） [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271023-210@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271023T153300Z
+DTEND:20271023T160300Z
+SUMMARY:📆 霜降
+DESCRIPTION:霜降：北京时间 10月23日 23:33（UTC 10-23 15:33）。
+ 太阳到达黄经 210°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271029@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271029T133600Z
+DTEND:20271029T140600Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 10月29日 13:36｜北京时间 10月29日 21:36
+ 。\n新月前后夜空没有月光干扰，是观测暗弱天体和银河
+ 的好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phase
+ s2001.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-STA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:🌠👀 南金牛座流星雨极大期 [视条件]
+DESCRIPTION:主极大日期：11月6日（IMO 只给日期），ZHR 5–10
+ ；另有较弱的早期极大约在 10月13日（ZHR 约 5）。活跃期
+  9月20日至11月20日。\n金牛座流星雨流星多较亮而慢，适
+ 合练习目视描绘。\n\n🔗 来源：https://imo.net/files/meteor-sho
+ wer/cal2027.pdf\n数据状态：官方来源核验｜核验日期 2026-12-
+ 14\n\n观测提示：实际可见数量受月光、天气、光害和辐
+ 射点高度影响；ZHR 是理想条件下的天顶每时率，不代表
+ 实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 南金牛座流星雨极大期 [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271106@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271106T080000Z
+DTEND:20271106T083000Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 11月6日 08:00｜北京时间 11月6日 16:00
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271107-225@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271107T153900Z
+DTEND:20271107T160900Z
+SUMMARY:📆 立冬
+DESCRIPTION:立冬：北京时间 11月7日 23:39（UTC 11-07 15:39）。
+ 太阳到达黄经 225°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-NTA-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:🌠👀 北金牛座流星雨极大期 [视条件]
+DESCRIPTION:极大日期：11月13日（IMO 只给日期），ZHR 约 5。
+ 活跃期 10月20日至12月10日；极大较平缓，可持续约十天
+ 。\n上弦月至满月之间，有月光干扰。\n\n🔗 来源：https:
+ //imo.net/files/meteor-shower/cal2027.pdf\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14\n\n观测提示：实际可见数量受月
+ 光、天气、光害和辐射点高度影响；ZHR 是理想条件下的
+ 天顶每时率，不代表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 北金牛座流星雨极大期 [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271114@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271114T032600Z
+DTEND:20271114T035600Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 11月14日 03:26｜北京时间 11月14日 11:26
+ 。\n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来
+ 源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：
+ 官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-LEO-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271118T060000Z
+DTEND:20271118T070000Z
+SUMMARY:⭐🌠👀 狮子座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 11月18日 06:00｜北京时间 11月18日 14:00
+ 。活跃期 11月6–30日，ZHR 约 15+。\n月亮为盈凸至满月后
+ 的亏凸月，有月光干扰。IMO 提示 11月17日 22h UT 附近可能
+ 升到 ZHR 40–50（北京时间 11月18日 06:00），属预测，不保
+ 证。\n\n🔗 来源：https://imo.net/files/meteor-shower/cal2027.pdf\n
+ 数据状态：官方来源核验｜核验日期 2026-12-14\n\n观测提
+ 示：实际可见数量受月光、天气、光害和辐射点高度影
+ 响；ZHR 是理想条件下的天顶每时率，不代表实际每小时
+ 可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 狮子座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 狮子座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271121@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271121T004800Z
+DTEND:20271121T011800Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 11月21日 00:48｜北京时间 11月21日 08:4
+ 8。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗
+  来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271122-240@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271122T131600Z
+DTEND:20271122T134600Z
+SUMMARY:📆 小雪
+DESCRIPTION:小雪：北京时间 11月22日 21:16（UTC 11-22 13:16）。
+ 太阳到达黄经 240°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:PL-VEN-MAR-20271125@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271125T013531Z
+DTEND:20271125T023531Z
+SUMMARY:⭐🪐 金星合火星 [器材参考] [视条件]
+DESCRIPTION:金星与火星相会：11月25日（UT），两者相距约 0.
+ 3°。\n日落后观测（11月24–25日），肉眼可见，双筒望远
+ 镜有帮助；南半球条件更好。\n\n🔗 来源：https://starwalk.
+ space/en/news/best-astronomical-events-2027 https://www.go-astronomy.com/e
+ vent-calendar.htm https://www.whatthestar.com/planets\n数据状态：多
+ 来源交叉核对（待官方星历复核）｜核验日期 2026-12-14\n\
+ n复核备注：Skyfield 1.55 + JPL DE440，按地心视黄经差 0° 求
+ 合相。重算为 2027-11-25 01:35:31.490 UTC（北京时间11月25日 09
+ :35）；原始记录只给 UTC 日期，没有精确源时刻，不能比
+ 较分钟差。与原来源存在差异，按本次明确的几何定义
+ 更新，具体来源定义差异保留供复核。原值：全天。
+CATEGORIES:conjunction
+URL:https://starwalk.space/en/news/best-astronomical-events-2027
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🪐 金星合火星 [器材参考] [视条件]
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271128@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271128T032400Z
+DTEND:20271128T035400Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 11月28日 03:24｜北京时间 11月28日 11:24
+ 。\n新月前后夜空没有月光干扰，是观测暗弱天体和银河
+ 的好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phase
+ s2001.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20271206@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271206T052200Z
+DTEND:20271206T055200Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 12月6日 05:22｜北京时间 12月6日 13:22
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271207-255@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271207T083800Z
+DTEND:20271207T090800Z
+SUMMARY:📆 大雪
+DESCRIPTION:大雪：北京时间 12月7日 16:38（UTC 12-07 08:38）。
+ 太阳到达黄经 255°，二十四节气之一。\n时刻来源：日本
+ 国立天文台 NAOJ 2027 年历要项（日本标准时间换算为北京
+ 时间）。\n\n🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/r
+ ekiyou272.html\n数据状态：官方来源核验｜核验日期 2026-12-1
+ 4
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20271213@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271213T160900Z
+DTEND:20271213T163900Z
+SUMMARY:🌕 望（满月） [视条件]
+DESCRIPTION:满月：UTC 12月13日 16:09｜北京时间 12月14日 00:09
+ 。\n满月前后月光明亮，不利于观测暗弱天体。\n\n🔗 来
+ 源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状态：
+ 官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-GEM-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271214T200000Z
+DTEND:20271214T210000Z
+SUMMARY:⭐🌠👀 双子座流星雨极大期 [视条件]
+DESCRIPTION:极大：以 UTC 12月14日 20:00 为中心｜北京时间 12
+ 月15日 04:00（凌晨）。活跃期 12月4–20日，ZHR 约 150。\n
+ ⚠️ 极大夜前一天是满月（12月13日），月亮位置偏北，
+ 严重干扰目视观测。\n\n🔗 来源：https://imo.net/files/meteor-
+ shower/cal2027.pdf\n数据状态：官方来源核验｜核验日期 2026-
+ 12-14\n\n观测提示：实际可见数量受月光、天气、光害和
+ 辐射点高度影响；ZHR 是理想条件下的天顶每时率，不代
+ 表实际每小时可见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 双子座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐🌠👀 双子座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-LQ-20271220@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271220T091100Z
+DTEND:20271220T094100Z
+SUMMARY:🌗 下弦
+DESCRIPTION:下弦月：UTC 12月20日 09:11｜北京时间 12月20日 17:1
+ 1。\n下弦月：后半夜月亮升起，上半夜夜空较暗。\n\n🔗
+  来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据状
+ 态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌗 下弦
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:TERM-20271222-270@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271222T024200Z
+DTEND:20271222T031200Z
+SUMMARY:⭐📆☀️🌍 冬至 [视条件]
+DESCRIPTION:冬至：北京时间 12月22日 10:42（UTC 12-22 02:42）。
+ 太阳到达黄经 270°，二十四节气之一。\n太阳到达最南端
+ ：北半球白昼最短，进入天文学上的冬天；南半球则是
+ 夏天。\n时刻来源：日本国立天文台 NAOJ 2027 年历要项（
+ 日本标准时间换算），与美国海军天文台时刻一致。\n\n
+ 🔗 来源：https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html h
+ ttps://weather.gov/media/ind/seasons.pdf\n数据状态：官方来源核
+ 验｜核验日期 2026-12-14
+CATEGORIES:solar_term
+URL:https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 冬至 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⭐📆☀️🌍 冬至 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MS-URS-2027@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271223T040000Z
+DTEND:20271223T050000Z
+SUMMARY:🌠👀 小熊座流星雨极大期 [视条件]
+DESCRIPTION:极大：UTC 12月23日 04:00｜北京时间 12月23日 12:00
+ （白天）。活跃期 12月17–26日，ZHR 约 10（偶尔可到 50）
+ 。\n2027 年无月光干扰；辐射点在北天，接近天亮时最高
+ 。\n\n🔗 来源：https://imo.net/files/meteor-shower/cal2027.pdf\n数
+ 据状态：官方来源核验｜核验日期 2026-12-14\n\n观测提示
+ ：实际可见数量受月光、天气、光害和辐射点高度影响
+ ；ZHR 是理想条件下的天顶每时率，不代表实际每小时可
+ 见数。
+CATEGORIES:meteor_shower_peak
+URL:https://imo.net/files/meteor-shower/cal2027.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 小熊座流星雨极大期 [视条件]
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌠👀 小熊座流星雨极大期 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-NM-20271227@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20271227T201200Z
+DTEND:20271227T204200Z
+SUMMARY:🌑 朔（新月） [视条件]
+DESCRIPTION:新月：UTC 12月27日 20:12｜北京时间 12月28日 04:12
+ 。\n新月前后夜空没有月光干扰，是观测暗弱天体和银河
+ 的好时机。\n\n🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phase
+ s2001.html\n数据状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月） [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
