@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tinyun-oracle//Astro2027 Test//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 天文日程-测试
+X-WR-CALDESC:星历 2027 免费导入测试版，包含 2027 年 1 月的 3 条现有月相日程。
+BEGIN:VEVENT
+UID:MOON-NM-20270107@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270107T202400Z
+DTEND:20270107T205400Z
+SUMMARY:🌑 朔（新月），年度最小朔月 [视条件]
+DESCRIPTION:新月：UTC 1月7日 20:24｜北京时间 1月8日 04:24。\n
+ 新月前后夜空没有月光干扰，是观测暗弱天体和银河的
+ 好时机。\n年度最小朔月：新月时月地距离约 406\,521 公
+ 里，是 2027 年最远的一次新月（moonblink）。\n\n🔗 来源
+ ：https://eclipse.gsfc.nasa.gov/phase/phases2001.html https://moonblink.i
+ nfo/Eclipse/astro/table/2027\n数据状态：官方来源核验｜核验
+ 日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌑 朔（新月），年度最小朔月 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FQ-20270115@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270115T203400Z
+DTEND:20270115T210400Z
+SUMMARY:🌓 上弦 [视条件]
+DESCRIPTION:上弦月：UTC 1月15日 20:34｜北京时间 1月16日 04:34
+ 。\n上弦月：傍晚月亮在南方天空，上半夜有月光。\n\n
+ 🔗 来源：https://eclipse.gsfc.nasa.gov/phase/phases2001.html\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌓 上弦 [视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:MOON-FM-20270122@astrocal-2027
+DTSTAMP:20261214T000000Z
+DTSTART:20270122T121700Z
+DTEND:20270122T124700Z
+SUMMARY:🌕 望（满月），年度最大满月（超级月亮） [视条
+ 件]
+DESCRIPTION:满月：UTC 1月22日 12:17｜北京时间 1月22日 20:17。\
+ n满月前后月光明亮，不利于观测暗弱天体。\n超级月亮
+ ：满月时月亮接近近地点，月地距离约 357\,644 公里，是 
+ 2027 年最近的一次满月。\n\n🔗 来源：https://eclipse.gsfc.nas
+ a.gov/phase/phases2001.html https://moonblink.info/Eclipse/astro/table/202
+ 7 https://starwalk.space/en/news/astronomical-events-calendar-2027\n数据
+ 状态：官方来源核验｜核验日期 2026-12-14
+CATEGORIES:moon_phase
+URL:https://eclipse.gsfc.nasa.gov/phase/phases2001.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌕 望（满月），年度最大满月（超级月亮） [
+ 视条件]
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

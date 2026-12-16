@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="星历 2027：把 2027 年值得记住的天象，做成能导入手机日历的中文日程。">
+  <title>星历 2027 · 把宇宙写进日历</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4f2e9;
+      --muted: #b5bdc9;
+      --dim: #8793a4;
+      --bg: #101827;
+      --panel: #172235;
+      --panel2: #1c2b40;
+      --line: rgba(220, 231, 244, .14);
+      --gold: #f3c779;
+      --mint: #a8dfcf;
+      --blue: #9fc9ff;
+      --radius: 22px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 82% 3%, rgba(88, 122, 172, .24), transparent 34rem),
+        radial-gradient(ellipse at 5% 32%, rgba(58, 102, 119, .12), transparent 26rem),
+        var(--bg);
+      font: 16px/1.72 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    a { color: var(--blue); text-underline-offset: .22em; }
+    a:hover { color: #d2e6ff; }
+    button, .button {
+      min-height: 48px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 11px 17px;
+      color: var(--ink);
+      background: var(--panel2);
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform .16s ease, border-color .16s ease, background .16s ease;
+    }
+    button:hover, .button:hover { transform: translateY(-1px); border-color: rgba(243, 199, 121, .65); }
+    .button.primary { color: #17202c; background: var(--gold); border-color: var(--gold); }
+    .button.secondary { background: rgba(23, 34, 53, .8); }
+    .button.ghost { background: transparent; }
+    .wrap { width: min(calc(100% - 36px), var(--max)); margin: 0 auto; }
+    .topbar { padding: 20px 0; border-bottom: 1px solid var(--line); }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: .02em; }
+    .brand-mark { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(243, 199, 121, .5); border-radius: 50%; color: var(--gold); }
+    .top-link { color: var(--muted); font-size: .92rem; }
+    .hero { padding: clamp(54px, 9vw, 100px) 0 62px; }
+    .eyebrow { color: var(--mint); font-size: .82rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 850px; margin: 13px 0 12px; font-size: clamp(2.5rem, 7vw, 5.1rem); line-height: 1.08; letter-spacing: -.055em; }
+    .hero h1 span { color: var(--gold); }
+    .subtitle { margin-bottom: 16px; color: var(--gold); font-size: clamp(1.05rem, 2.5vw, 1.3rem); font-weight: 700; }
+    .lead { max-width: 690px; color: #d6dce5; font-size: clamp(1.07rem, 2.5vw, 1.23rem); }
+    .tagline { color: var(--muted); margin-bottom: 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 18px; }
+    .hint { max-width: 800px; padding: 15px 17px; border-left: 3px solid var(--gold); border-radius: 0 12px 12px 0; color: #e5e3dc; background: rgba(243, 199, 121, .08); }
+    .hint strong { color: var(--gold); }
+    .hero-meta { margin: 20px 0 0; color: var(--dim); font-size: .88rem; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    .section-head { max-width: 760px; margin-bottom: 27px; }
+    .section-head h2 { margin-bottom: 8px; font-size: clamp(1.7rem, 4vw, 2.55rem); line-height: 1.2; letter-spacing: -.035em; }
+    .section-head p { margin-bottom: 0; color: var(--muted); }
+    .steps, .cards, .why-grid { display: grid; gap: 14px; }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .card { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(28, 43, 64, .9), rgba(23, 34, 53, .9)); }
+    .card h3 { margin-bottom: 9px; font-size: 1.14rem; }
+    .card p, .card li { color: #c8d0dc; }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .step-number { display: grid; place-items: center; width: 35px; height: 35px; margin-bottom: 13px; border-radius: 50%; color: #17202c; background: var(--mint); font-weight: 800; }
+    .step-note { color: var(--dim) !important; font-size: .91rem; }
+    .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; }
+    table { width: 100%; min-width: 850px; border-collapse: collapse; background: rgba(23, 34, 53, .72); }
+    th, td { padding: 14px 15px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: #f7e2b7; background: rgba(243, 199, 121, .08); font-size: .92rem; }
+    td { color: #d3dbe5; }
+    tr:last-child td { border-bottom: 0; }
+    .price { color: var(--gold); font-size: 1.15rem; font-weight: 800; white-space: nowrap; }
+    .fine { margin-top: 11px; color: var(--dim); font-size: .88rem; }
+    .callout { margin-top: 18px; padding: 18px 20px; border: 1px solid rgba(168, 223, 207, .24); border-radius: 15px; background: rgba(168, 223, 207, .07); }
+    .callout strong { color: var(--mint); }
+    .boundary { display: block; margin-top: 12px; color: var(--dim); font-size: .9rem; }
+    .badge { display: inline-block; margin: 0 6px 6px 0; padding: 2px 9px; border: 1px solid rgba(168, 223, 207, .3); border-radius: 99px; color: var(--mint); font-size: .82rem; }
+    .delivery { border-color: rgba(243, 199, 121, .25); }
+    .faq { display: grid; gap: 9px; }
+    details { padding: 15px 18px; border: 1px solid var(--line); border-radius: 14px; background: rgba(23, 34, 53, .7); }
+    summary { cursor: pointer; font-weight: 700; }
+    details p { margin: 10px 0 0; color: #c8d0dc; }
+    .source-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 20px; padding-left: 20px; }
+    .source-list li { color: var(--muted); overflow-wrap: anywhere; }
+    .footer { padding: 30px 0 44px; border-top: 1px solid var(--line); color: var(--dim); font-size: .9rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (max-width: 760px) {
+      .steps, .cards, .why-grid, .source-list { grid-template-columns: 1fr; }
+      .hero { padding-top: 54px; }
+      section { padding: 48px 0; }
+      .wrap { width: min(calc(100% - 28px), var(--max)); }
+      .top-link { display: none; }
+      .hero-actions .button { width: 100%; justify-content: center; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="星历 2027 首页"><span class="brand-mark" aria-hidden="true">✦</span><span>听筠 Tinyun</span></a>
+      <a class="top-link" href="#pricing">版本与价格</a>
+      <a class="top-link" href="#faq">常见问题</a>
+      <a class="top-link" href="guide.pdf">下载 PDF 说明</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:0">
+      <div class="wrap">
+        <div class="eyebrow">Tinyun-oracle · 2027 天文日程</div>
+        <h1>星历 2027<br><span>· 把宇宙写进日历</span></h1>
+        <p class="subtitle">2027 天文日程</p>
+        <p class="lead">2027 年天文日程，含日食、月相、流星雨、行星冲日等，一键导入手机日历。</p>
+        <p class="tagline">与星辰同行</p>
+        <div class="hero-actions">
+          <a class="button primary" href="test2027.ics">先试测试版（免费）</a>
+          <a class="button secondary" href="#delivery">已购用户导入入口与复制链接</a>
+          <a class="button ghost" href="#delivery-format">付款后直接获取 ICS 文件</a>
+          <button class="button ghost" id="copy-test-link" type="button">复制测试版导入链接</button>
+        </div>
+        <div class="hint"><strong>建议先导入测试版。</strong>导入前，先在手机日历 App 新建专用日历。测试时命名“2027 天文日程-测试”；确认显示正常后，删除测试日历，再新建“2027 天文日程”导入正式包。</div>
+        <p class="hero-meta">同一日历只导入一个内容包、一种语言。中英文或两个密度不要同时导入，以免重复。</p>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>三步开始</h2>
+          <p>先用测试包确认导入和显示，再选择一份正式包。不要把测试日历和正式日历混在一起。</p>
+        </div>
+        <div class="steps">
+          <article class="card">
+            <div class="step-number">1</div>
+            <h3>新建专用日历</h3>
+            <p>测试时建“2027 天文日程-测试”；正式使用时建“2027 天文日程”。iPhone 用户在导入前把对应日历设为默认日历，或在导入界面确认目标日历。</p>
+          </article>
+          <article class="card">
+            <div class="step-number">2</div>
+            <h3>导入测试版</h3>
+            <p>用系统浏览器打开本页的测试版 .ics 直链。iPhone 请用 Safari；安卓通常会先下载，再选择系统日历打开。</p>
+            <p class="step-note">测试版含 2027 年 1 月的 3 条月相日程，只用于验证导入和显示。</p>
+          </article>
+          <article class="card">
+            <div class="step-number">3</div>
+            <h3>删除测试，再导入正式版</h3>
+            <p>确认正常后，在日历列表删除整个测试日历，再新建正式日历。按需导入 Basic 或 Advanced 的一个包，并只选一种语言。</p>
+            <p class="step-note">若误导入系统主日历，后续通常只能逐条删除或借助批量清理工具。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>两个日程密度，按习惯选择</h2>
+          <p>两版使用同一套多源比对处理方法；差别在事件覆盖密度与范围，不代表精度高低。一次购买，不是订阅。</p>
+        </div>
+        <div class="table-scroll" role="region" aria-label="版本与价格对比" tabindex="0">
+          <table>
+            <thead><tr><th>版本</th><th>价格</th><th>日程数量</th><th>覆盖类别</th><th>包含关系</th><th>语言与权益</th><th>推荐人群</th><th>导入方式</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>爱好者版（Basic）</strong></td>
+                <td class="price">9.9 元</td>
+                <td>96 条</td>
+                <td>月相、流星雨、日月食、主要行星事件等</td>
+                <td>基础密度</td>
+                <td>中文版为基础权益；同级 English Basic 为购后自愿支持感谢福利</td>
+                <td>不想手机日历太满的用户</td>
+                <td>购后复制导入链接或接收 ICS 文件；每个日历只导入一个包、一种语言</td>
+              </tr>
+              <tr>
+                <td><strong>专业版（Advanced）</strong></td>
+                <td class="price">19.9 元</td>
+                <td>319 条</td>
+                <td>包含爱好者版全部内容，并增加更多事件与观测参考</td>
+                <td>已包含 Basic；购后有 Basic 内容与 Advanced 内容两个入口，二选一</td>
+                <td>中文版为基础权益；同级 English Advanced 为购后自愿支持感谢福利；也可选择 English Basic 低密度包</td>
+                <td>想查看更完整天象的用户</td>
+                <td>购后复制导入链接或接收 ICS 文件；Basic 与 Advanced 二选一</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">数量按可导入日程事件计算，不含日历说明图例。专业版已包含爱好者版的全部内容；购买后按需选一个包导入即可。</p>
+        <div class="callout"><strong>英文版是购后自愿支持福利，不单独售卖、不另设语言价格。</strong>购后感谢福利：如愿意在任意内容平台点赞、转发或关注支持听筠，可凭订单与支持截图联系领取同级别英文版；不强制，不参与也不影响中文版使用。爱好者版只对应 English Basic；专业版对应 English Advanced，也可选 English Basic 低密度包。福利不与好评、评分或晒单返现绑定，具体以发布平台规则为准。</div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>为什么是星历 2027</h2>
+          <p>把 2027 年值得记住的天象，做成能导入手机日历的中文日程。</p>
+        </div>
+        <div class="why-grid">
+          <article class="card">
+            <h3>关键时间做多源比对</h3>
+            <p>不同天文台的历表算法、时间标准和观测地条件可能不同。我们对关键事件做多来源比对，并用 Skyfield 与 JPL DE440 对部分月亮或行星接近、月球近远地点及行星几何事件独立重算；遇到差异时保留来源和计算定义。</p>
+            <p>待确认示例：紫金山天文台 2027 年历资料的月相表列 1 月 16 日上弦 04:35；当前 ICS 的 UTC 时刻换算为北京时间 04:34。表格只注明精确到分，该页未明确写出时间标准，因此保留为分钟级来源差异，不据此单独改写日程。</p>
+            <span class="boundary">边界：少量事件仍为单源或近似参考。日历不宣称“唯一准确时间”；观测前请以权威来源和当地条件为准。</span>
+          </article>
+          <article class="card">
+            <h3>重要备注可追溯</h3>
+            <p>关键日程备注附来源机构或链接；单源、预测性和条件性内容会在备注中说明。产品页和 PDF 列出主要资料入口，方便继续查阅。</p>
+            <span class="boundary">边界：外部链接能否打开会随网络环境变化，链接打不开不影响日历导入。</span>
+          </article>
+          <article class="card">
+            <h3>先测试，再导入；整个日历可删</h3>
+            <p>提供免费测试包和短步骤手册。先新建“2027 天文日程”专用日历并设为默认，导入时选对目标日历，之后可从日历列表删除整个日历。</p>
+            <span class="boundary">边界：如果直接导入系统主日历，之后可能需要逐条删除。</span>
+          </article>
+          <article class="card">
+            <h3>两种密度，买断使用</h3>
+            <p>Basic 适合简洁日历；Advanced 包含 Basic 的全部内容，并提供一个低密度入口和一个完整入口，用户二选一导入。一次购买，不是自动续费订阅。</p>
+            <span class="boundary">边界：交付文件是快照；如有后续更新，需要重新导入。英文版为购后自愿支持的同级感谢福利。</span>
+          </article>
+        </div>
+        <div class="callout"><strong>我们不承诺：</strong>不替代天文台预报，不保证全国各地都能看到，不承诺精确到秒。月掩、需器材、低空或受天气与光污染影响的事件会标注 <span class="badge">区域性</span><span class="badge">器材参考</span><span class="badge">视条件</span>，观测前请核对当地预报与地平线条件。</div>
+      </div>
+    </section>
+
+    <section id="delivery">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>购买与正式包领取</h2>
+          <p>GitHub Pages 是公开静态页面，不能验证付款状态。本页只公开免费测试包、产品说明和使用方法。</p>
+        </div>
+        <div class="cards">
+          <article class="card delivery">
+            <h3>爱好者版，9.9 元</h3>
+            <p>付款后直接交付爱好者版 ICS 文件（支持平台自动发货或人工私发），文件名：<code>星历2027_爱好者版_CN.ics</code>。已购用户也可使用订单消息中的导入入口，复制 ICS 直链到系统浏览器打开。</p>
+            <p><a class="button secondary" href="#english">查看英文福利规则</a></p>
+          </article>
+          <article class="card delivery">
+            <h3>专业版，19.9 元</h3>
+            <p>付款后直接交付专业版 ICS 文件，文件名：<code>星历2027_专业版_CN.ics</code>。专业版已包含爱好者版全部内容；如已购用户选择链接导入，可在订单消息中选 Basic 或 Advanced 导入入口，二选一。</p>
+            <p>同级英文福利文件名为 <code>Advanced_EN.ics</code>；也可选择 <code>Basic_EN.ics</code> 作为低密度入口。只选一种语言、一个包。</p>
+          </article>
+        </div>
+        <div class="callout"><strong>正式包不在公开页面展示直链。</strong>付款后直接交付对应 .ics 文件，支持销售平台自动发货或人工私发；已购用户另可按订单消息中的说明复制导入链接。本静态页面不承担收款或付款校验。</div>
+      </div>
+    </section>
+
+    <section id="import">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>导入链接、直接交付文件与手机兼容</h2>
+          <p>本页不提供 webcal 订阅链接。已购用户优先复制订单消息中的 .ics 导入链接并在浏览器打开；付款后也会直接收到对应 .ics 文件，作为交付与备用方式。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>iPhone / iPad</h3>
+            <ol>
+              <li>先在系统日历 App 新建专用日历，并将它设为默认日历；或在导入界面确认目标日历。</li>
+              <li>用 Safari 打开 .ics 直链，进入日历导入界面后点“添加全部”。</li>
+              <li>导入后在日历列表确认事件归属。删除时删除专用日历整体。</li>
+            </ol>
+            <p class="step-note">微信、Gmail 等 App 的内置预览可能不进入“添加全部”界面，请改用 Safari。</p>
+          </article>
+          <article class="card">
+            <h3>安卓手机</h3>
+            <ol>
+              <li>用系统浏览器或 Chrome 打开链接；若文件下载，完成后选择用系统“日历”打开或导入。</li>
+              <li>部分机型或日历 App 对 .ics 的支持有限，可使用付款后收到的 .ics 文件，再交给系统日历导入。</li>
+              <li>导入前先建立专用日历；导入后确认目标日历，再按需删除整个日历。</li>
+            </ol>
+          </article>
+          <article class="card" id="delivery-format">
+            <h3>付款后直接交付 .ics 文件</h3>
+            <p>付款后通过平台自动发货或人工私发对应文件。文件是快照，后续更新需重新获取并导入。导入前先新建“2027 天文日程”专用日历并设为默认，再用系统日历 App 打开文件。</p>
+            <p class="step-note">如果在微信收到 .ics 文件，不要在微信内直接预览；请按设备情况保存后用系统浏览器、邮件或“文件”App 打开，再交给系统日历导入。链接版仍优先推荐。</p>
+          </article>
+          <article class="card">
+            <h3>来源链接与预览</h3>
+            <p>备注中的外部链接可能受网络环境影响。Gmail 等内置预览有时只显示事件文本列表、不提供“添加全部”；请复制 .ics 直链到 Safari 或系统浏览器打开，或从邮件/文件 App 打开购后收到的 .ics 文件。</p>
+          </article>
+        </div>
+        <div class="callout"><strong>微信内肯定打不开。</strong>请复制链接到 Safari、Chrome 等系统浏览器打开；不要在微信内直接打开或下载。若已误导入系统默认主日历，通常只能逐条删除或使用第三方批量清理工具。</div>
+      </div>
+    </section>
+
+    <section id="english">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>英文版感谢福利</h2>
+          <p>英文版不单独定价、不拆第三档、不作为交易前置条件。</p>
+        </div>
+        <div class="card">
+          <p>购后感谢福利：如愿意在任意内容平台点赞、转发或关注支持听筠，可凭订单与支持截图联系领取同级别英文版；不强制，不参与也不影响中文版使用。</p>
+          <ul>
+            <li>Basic 购买者对应 English Basic，不提供 English Advanced。</li>
+            <li>Advanced 购买者对应 English Advanced；也可选择 English Basic 低密度版。两个英文包按需选一个。</li>
+            <li>英文福利不绑定好评、评分或晒单返现；不强制三连、关注或转发，具体以发布平台规则为准。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>常见问题</h2>
+        </div>
+        <div class="faq">
+          <details><summary>为什么先导入测试版？</summary><p>测试版含 2027 年 1 月 3 条现有月相日程，用于确认手机能打开 .ics、事件显示正常、日历归属正确。它不是正式数据包。</p></details>
+          <details><summary>导入后怎么删除？</summary><p>在系统日历的日历列表中删除“2027 天文日程”或“2027 天文日程-测试”整个日历。误导入系统主日历时，通常只能逐条删除或使用第三方批量清理工具。</p></details>
+          <details><summary>安卓打不开怎么办？</summary><p>请用系统浏览器打开；如果 Chrome 只下载 .ics，下载完成后选择用系统“日历”打开或导入。不同机型和日历 App 兼容性有限，也可以从系统文件 App 打开付款后收到的 .ics 文件。</p></details>
+          <details><summary>导入链接和直接交付文件有什么区别？</summary><p>优先推荐已购用户复制 .ics 直链到系统浏览器导入；付款后也会直接交付对应 .ics 文件，作为交付与备用方式。文件是快照，后续更新需重新导入。两种方式都不使用订阅链接。</p></details>
+          <details><summary>备注里的链接打不开怎么办？</summary><p>外部网站的可达性会受网络环境影响；链接打不开不影响日历导入。可按备注中的来源机构名称自行检索，或查阅 PDF 的数据来源页。</p></details>
+          <details><summary>专业版里的两个包能同时导入吗？</summary><p>不能。Advanced 已包含爱好者版内容，购买后选择 Basic 内容入口或 Advanced 完整入口，二选一；都导入会出现重复。</p></details>
+          <details><summary>爱好者版和专业版怎么选？</summary><p>Basic 有 96 条日程，适合不想日历太满的用户；Advanced 有 319 条，包含 Basic 全部内容并增加更多事件，适合想看更完整天象的用户。两版的数据处理方法一致，差别在覆盖范围和密度。</p></details>
+          <details><summary>中文版和英文版能同时导入吗？</summary><p>不建议。同一日历只导入一个包、一种语言，否则可能重复或混杂。需要换语言时，先删除当前专用日历，再导入另一种语言版本。</p></details>
+          <details><summary>英文版单独卖吗？</summary><p>不单独售卖，不拆语言加价档。英文版是购后自愿支持感谢福利，只对应同级别。</p></details>
+          <details><summary>买爱好者版能领专业版英文吗？</summary><p>不能。Basic 买家对应 English Basic；Advanced 买家对应 English Advanced，也可以选择低密度的 English Basic。</p></details>
+          <details><summary>不点赞、转发或关注，还能使用中文版吗？</summary><p>可以。中文版购买权益不受影响。英文版为自愿支持的感谢福利，不强制，也不绑定好评、评分或晒单返现。</p></details>
+          <details><summary>日程时间是北京时间吗？</summary><p>中文内容以北京时间（Asia/Shanghai，UTC+8）解释；ICS 中具体时刻以 UTC（Z）存储，日历 App 按设备时区显示。中国大陆用户请确认手机时区为北京时间。英文包会注明 UTC 时间标准。</p></details>
+          <details><summary>导入后提醒不生效怎么办？</summary><p>ICS 事件本身不一定含提醒设置。请在日历 App 中检查该事件的提醒选项或系统通知权限；本产品不保证不同 App 自动创建提醒。</p></details>
+          <details><summary>微信里打不开怎么办？</summary><p>微信内肯定打不开 .ics 导入流程。请复制链接到 Safari、Chrome 等系统浏览器打开，不要在微信内直接打开或下载。</p></details>
+          <details><summary>Gmail 里只看到列表，没有“添加全部”怎么办？</summary><p>这是内置预览的常见表现。请复制 .ics 直链到 Safari 或系统浏览器打开，或从邮件/文件 App 打开购后收到的 .ics 文件。</p></details>
+          <details><summary>不同天文台给的时间为什么不一样？</summary><p>差异可能来自历表、时间标准、观测地点或事件定义。我们对关键天象做多来源比对；已重算的部分事件会在备注保留计算方法和差异，不强行宣称唯一时间。比如，紫金山天文台 2027 年历资料的月相表列 1 月 16 日上弦 04:35，当前 ICS 为北京时间 04:34；由于该表页未明确标注时间标准，这一处分钟级差异列为待确认，没有据此改写日程。实际观测以权威来源与当地条件为准。</p></details>
+          <details><summary>“单源”是什么意思？</summary><p>表示该条暂时没有找到第二个独立可靠来源，或使用近似参考；备注会标明其状态。它可以用于日历提醒，但不作为精确承诺。</p></details>
+          <details><summary>中国各地都能看到日历里的天象吗？</summary><p>不一定。日食、月掩和低空事件具有地域性；天气、地平线、光污染、月光和器材都会影响观测。请以事件备注及当地预报为准。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>数据来源与边界</h2>
+          <p>每条日程的具体依据以该事件备注为准。以下为部分主要资料入口，网络可达性因地区而异。</p>
+        </div>
+        <ul class="source-list">
+          <li><a href="https://www.pmo.cas.cn/xwdt2019/kpdt2019/202203/P020251230620718707826.pdf#page=7" rel="noopener">中国科学院紫金山天文台，2027 年历月相表（PDF 第 7 页，表列单位到分）</a></li>
+          <li><a href="https://eclipse.gsfc.nasa.gov/OH/OH2027.html" rel="noopener">NASA Eclipse Web Site，2027 年日月食资料</a></li>
+          <li><a href="https://eclipse.gsfc.nasa.gov/phase/phases2001.html" rel="noopener">NASA，月相时刻资料</a></li>
+          <li><a href="https://ssd.jpl.nasa.gov/horizons/" rel="noopener">NASA/JPL Horizons，太阳系天体星历</a></li>
+          <li><a href="https://ssd.jpl.nasa.gov/doc/de440_de441.html" rel="noopener">JPL DE440 / DE441 星历说明</a></li>
+          <li><a href="https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html" rel="noopener">日本国立天文台，2027 年历与节气资料</a></li>
+          <li><a href="https://imo.net/files/meteor-shower/cal2027.pdf" rel="noopener">International Meteor Organization，2027 流星雨预测日历</a></li>
+          <li><a href="https://rhodesmill.org/skyfield/" rel="noopener">Skyfield 文档，独立计算方法说明</a></li>
+        </ul>
+        <div class="callout"><strong>观测免责声明：</strong>本日历是天文事件的整理与观测参考，不替代天文台预报；不保证各地可见性，也不承诺单一“唯一准确时间”。实际观测请以权威来源、当地天气和观测条件为准。</div>
+      </div>
+    </section>
+
+    <section id="feedback">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>反馈与售后</h2>
+          <p>购买、文件领取或使用问题，请通过购买平台的订单消息联系听筠 Tinyun。若你从其他入口获得本页，请从原发布入口留言。</p>
+        </div>
+        <p class="fine">意见和问题欢迎反馈；反馈、评价与英文感谢福利彼此独立。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>听筠 Tinyun · Tinyun-oracle</span>
+      <span>星历 2027 · 与星辰同行</span>
+      <a href="guide.pdf">下载 PDF 使用说明与数据来源</a>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var button = document.getElementById("copy-test-link");
+      var canonical = "https://tinyun-oracle.github.io/Astro2027/test2027.ics";
+      button.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(canonical).then(function () {
+            button.textContent = "已复制测试版直链";
+          }).catch(function () {
+            window.prompt("复制测试版 .ics 直链：", canonical);
+          });
+        } else {
+          window.prompt("复制测试版 .ics 直链：", canonical);
+        }
+      });
+    }());
+  </script>
+</body>
+</html>
