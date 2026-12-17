@@ -87,6 +87,10 @@
     .step p, .step li { color: #f1e8f5; }
     .callout { margin-top: 16px; padding: 16px 18px; border: 1px solid rgba(255,211,165,.28); border-radius: 16px; color: #fff1e2; background: rgba(138,47,94,.25); }
     .callout strong { color: var(--peach); }
+    .legend-grid .card { border-color: rgba(255,211,165,.26); background: rgba(255,255,255,.075); }
+    .legend-grid p { margin-bottom: 11px; }
+    .legend-grid p:last-child { margin-bottom: 0; }
+    .legend-grid strong { color: #ffe0bf; }
     .plans { align-items: stretch; }
     .plan { position: relative; height: 100%; padding: 23px; }
     .plan.recommended { border-color: rgba(255,211,165,.65); background: linear-gradient(145deg, rgba(76,40,82,.72), rgba(17,14,34,.91)); box-shadow: inset 0 4px 0 var(--peach), 0 18px 40px rgba(0,0,0,.2); }
@@ -150,7 +154,7 @@
         <h1>把宇宙写进日历</h1>
         <p class="subtitle">与星辰同行 · 2027 天文日程</p>
         <p class="lead">月相、流星雨、日月食、行星冲日……我把 2027 年值得留意的天象整理成手机日历里的中文提醒。</p>
-        <div class="delivery-note"><strong>购后交付：</strong>所购档位正式日程、一份约 2–3 条的导入测试小包、使用说明 PDF，以及已购用户的导入链接说明。测试小包用于先确认手机显示和日历归属。</div>
+        <div class="delivery-note"><strong>购后交付：</strong>所购档位的中英文日程文件、固定 2 条的导入测试小包和使用说明 PDF。测试内容是 2027 年 1 月 16 日上弦、1 月 22 日满月；先确认手机显示和日历归属，再导入正式日程。安卓机型不确定时，购买前请先联系我索取测试包确认能否同步。</div>
         <div class="actions">
           <a class="button primary" href="#steps">看看购后测试小包怎么导</a>
           <a class="button" href="#pricing">选一个适合的版本</a>
@@ -162,11 +166,11 @@
 
     <section id="steps">
       <div class="wrap section-panel glass">
-        <div class="section-head"><span class="section-kicker">第一次导入</span><h2>跟着手机弹窗一步步来</h2><p>测试小包随订单交付。先把日历位置安排好，再导全年正式日程。</p></div>
-        <article class="step"><span class="step-num">1</span><div><h3>用系统浏览器打开购后测试小包</h3><p>用 Safari、Chrome 或手机系统浏览器打开它。弹出“添加日程 / 导入”页面时，先看一眼有没有“添加到哪个日历 / 类别”的选择入口。</p></div></article>
-        <article class="step"><span class="step-num">2</span><div><h3>能选日历，就在弹窗里新建一个</h3><p>点开日历选择入口，新建“2027 天文日程-测试”，选中它，再点“添加全部 / 导入”。如果之后还没建正式日历，导正式包前再新建“2027 天文日程”并设为默认。</p><p>有些 iPhone 页面只显示“添加全部”，会直接进默认日历。测试小包只有 2–3 条，可以先确认显示；正式包导入前，再去日历 App 的日历列表新建“2027 天文日程”并设为默认。</p></div></article>
-        <article class="step"><span class="step-num">3</span><div><h3>确认正常后，再导入正式版</h3><p>如果测试包进了“2027 天文日程-测试”，在日历列表删除整个测试日历。若它直接进了系统主日历，只需清掉那 2–3 条测试事件。</p><p><strong>正式包导入前一定先建好“2027 天文日程”专用日历。</strong>之后不想看，可以隐藏整个日历，或删除整个日历，不用逐条删。专业版的 Basic 与 Advanced 两个入口按需选一个。</p></div></article>
-        <div class="callout"><strong>记住：</strong>只有正式事件误进系统主日历、当初没建专用日历时，才可能需要逐条删或用日历支持的批量清理。</div>
+        <div class="section-head"><span class="section-kicker">两种导入方式</span><h2>先建专用日历，再导入 2 条测试日程</h2><p>测试内容是 1 月 16 日上弦和 1 月 22 日满月。确认显示正常、归属正确后，删除测试日历，再导正式版。</p></div>
+        <article class="step"><span class="step-num">1</span><div><h3>先准备好专用日历</h3><p>在手机系统日历里新建“2027 天文日程”，并设为默认。测试时可另建“2027 天文日程-测试”。这样之后可以整本删除或隐藏，不用逐条清理。</p></div></article>
+        <article class="step"><span class="step-num">2</span><div><h3>方式一｜直接文件（iPhone 推荐）</h3><p>把付款后收到的 .ics 文件保存到 iPhone「文件」App。左手长按文件一直不松，右手从屏幕底部上划切到桌面，再打开系统「日历」App；左手继续按住文件，把它拖到 2027 年任意一天的日期上再松手，按弹窗完成导入。<strong>从长按到松手前，全程不要松开文件。</strong>导入前确认“2027 天文日程”已设为默认日历。</p><p>部分安卓机型可在系统日历里选“导入文件 / 添加文件”；不同机型入口会不同。</p></div></article>
+        <article class="step"><span class="step-num">3</span><div><h3>方式二｜复制链接到系统浏览器</h3><p>已购用户复制对应 .ics 链接，在 Safari、Chrome 等系统浏览器打开，通常会出现“添加全部”。部分安卓浏览器可能打不开或只下载文件；安卓用户不确定时，购买前先联系我索取测试包确认能否同步，购后也可先用这 2 条测试日程检查。</p></div></article>
+        <div class="callout"><strong>微信提示：</strong>在微信里可能打不开，这很正常。复制链接到系统浏览器打开；微信收到 .ics 文件时，先保存，再用系统浏览器、邮件或「文件」App 打开。测试正常后删除“2027 天文日程-测试”，再导正式包。</div>
       </div>
     </section>
 
@@ -179,31 +183,43 @@
             <h3>爱好者版 Basic</h3>
             <p class="price"><strong>9.9 元</strong><span class="count">96 条</span></p>
             <p>包含主要月相和重要天象，适合先从年度重点看起。</p>
-            <ul><li>购买后交付 Basic 中文正式日程</li><li>另附购后导入测试小包和使用说明</li><li>自愿支持后可领取 Basic_EN.ics；不提供 Advanced 英文版</li></ul>
+            <ul><li>交付 2027-CN-Basic.ics 与 2027-EN-Basic.ics</li><li>附 2 条购后测试日程和使用说明 PDF</li><li>中英文可分开建日历并存，是否显示由你决定</li></ul>
           </article>
           <article class="card plan recommended">
             <span class="plan-tag">更完整 · 推荐</span>
             <h3>专业版 Advanced</h3>
             <p class="price"><strong>19.9 元</strong><span class="count">319 条</span></p>
             <p>内容更完整、更专业，已包含爱好者版全部日程，并补充更多行星、月球和进阶观测事件。想把 2027 年天象收得更全，建议选专业版。</p>
-            <ul><li>已包含 Basic 全部内容</li><li>付款后提供“爱好者版内容”和“专业版内容”两个入口，二选一导入</li><li>自愿支持后会收到 Advanced_EN.ics 和 Basic_EN.ics 两个英文文件；同一日历按需选一个</li></ul>
+            <ul><li>交付 2027-CN-Advanced.ics、2027-EN-Advanced.ics 和 2027-EN-Basic.ics</li><li>已含爱好者版全部内容，另附 2 条测试日程和使用说明 PDF</li><li>专业版与爱好者版、中英文可分别建日历并存；想少看时隐藏暂时不用的一本</li></ul>
           </article>
         </div>
-        <div class="callout"><strong>一次买断，不是订阅。</strong>专业版已含爱好者版内容，两个入口不要同时导。中文版和英文版也不要同时导进同一个日历。</div>
-        <p class="small" style="margin:14px 2px 0">英文版是购后感谢小礼：如愿意在任意内容平台点赞、转发或关注支持听筠，可凭订单与支持截图联系领取；完全自愿，不领也不影响中文版使用，不绑定好评或晒单。</p>
+        <div class="callout"><strong>一次买断，不是订阅。</strong>独立日程编号让不同版本和语言可以分开导入、各自显示或隐藏。为避免同一本日历里重复，建议 Basic / Advanced 和中文 / 英文分别放进不同日历；专业版已包含爱好者版全部内容。</div>
+        <p class="small" style="margin:14px 2px 0">英文版为同档福利，不另收费、不越级。Basic 对应 Basic 英文；Advanced 对应 Advanced 英文，也附 Basic 英文作为较少事件的选择。</p>
       </div>
     </section>
 
     <section id="why">
       <div class="wrap section-panel glass">
-        <div class="section-head"><span class="section-kicker">为什么是星历 2027</span><h2>把重要天象，整理成顺手的小提醒</h2></div>
-        <div class="grid three">
-          <article class="card"><h3>关键时间认真核对</h3><p>关键天象做了多来源比对；部分月亮、行星接近和月球近远地点还用 Skyfield + JPL DE440 独立重算。拿不准的地方会说明。</p></article>
-          <article class="card"><h3>点开日程能看出处</h3><p>重要事件的参考来源写在备注里。个别外链受网络影响打不开，也不影响日程导入。</p></article>
-          <article class="card"><h3>先整理日历，之后好清理</h3><p>按说明建一个专用日历。之后不想看，隐藏或整本删除即可；不用挨条清理。</p></article>
-          <article class="card"><h3>购后先试小包</h3><p>测试小包有约 2–3 条，用来确认手机显示、导入方式和日历归属，再导正式全年内容。</p></article>
-          <article class="card"><h3>想收得更全，选专业版</h3><p>爱好者版列出主要月相与重要天象；专业版包含全部基础内容，并加入更多行星、月球和进阶观测事件。</p></article>
-          <article class="card"><h3>把观测边界也说清楚</h3><p>月掩、需器材或受地点和天气影响的事件会写明条件。本日历不保证各地都能看到。</p></article>
+        <div class="section-head"><span class="section-kicker">为什么是星历 2027</span><h2>把 2027 年重要天象，整理成能同步放进手机日历的日程</h2></div>
+        <div class="grid">
+          <article class="card"><h3>时间不只看一个来源</h3><p>不同天文台的时刻有时会差几分钟。关键天象做了多来源比对，部分月亮、行星接近和月球近远地点还用 Skyfield + JPL DE440 重算。有差异就保留说明，例如 1 月 16 日上弦 04:34 / 紫金山 04:35，不硬说只有一个时间。<br><strong>边界：</strong>不替代天文台最新预报，也不保证各地都能看见。</p></article>
+          <article class="card"><h3>日程出处可以自己查</h3><p>备注附参考机构和链接，优先选大陆较容易打开的来源。外链偶尔打不开不影响导入，也方便你自己核对。</p></article>
+          <article class="card"><h3>不同日程可以分开收好</h3><p>各版本和语言用独立日程编号，可以分别建日历、按需隐藏。买专业版后，平时可只显示爱好者版；想看细节时再打开专业版。中英文也能各放一本日历里共存。</p></article>
+          <article class="card"><h3>两档选择，英文同档赠送</h3><p>爱好者版是基础档；专业版收录更全、更专业，也包含爱好者版全部内容，想把天象收得更全可选专业版。英文版为同档福利，不单卖、不加语言价。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="legend" aria-labelledby="legend-title">
+      <div class="wrap section-panel glass">
+        <div class="section-head"><span class="section-kicker">快速看懂日程</span><h2 id="legend-title">日历里的表情和标签是什么意思？</h2><p>打开日程时，可以照这张小图例看观测方式、重要程度和适用条件。</p></div>
+        <div class="grid three legend-grid">
+          <article class="card"><h3>重要程度与观测方式</h3><p>⭐ 值得关注　｜　⭐⭐ 年度重点　｜　⭐⭐⭐ 特别重要 / 不可错过</p><p>👀 肉眼可见　｜　🔭 需要双筒或望远镜</p><p>🕶️ 需合格太阳滤镜（看日食必须用）　｜　⚠️ 特别注意</p></article>
+          <article class="card"><h3>观测时间与地点</h3><p>🌍 仅部分地区可见　｜　🌅 黎明或黄昏观测</p><p>🔗 备注里有来源链接　｜　💡 备注里有额外说明</p><p>[区域性] 只在部分地区　｜　[视条件] 看天气、地点、月光等条件</p></article>
+          <article class="card"><h3>月相与太阳</h3><p>🌑 朔（新月）　｜　🌓 上弦　｜　🌕 望（满月）　｜　🌗 下弦</p><p>🌙 月球相关　｜　☀️ 太阳相关</p></article>
+          <article class="card"><h3>天体类别</h3><p>🌠 流星雨　｜　☄️ 彗星或小天体</p><p>🪐 行星　｜　✨ 恒星、星团</p></article>
+          <article class="card"><h3>轨道位置与纪念日</h3><p>📆 二十四节气　｜　↩️ 行星留 / 开始或结束逆行</p><p>📐 冲日、大距、近远地点等几何位置</p><p>🚀💥 航天或纪念日</p></article>
+          <article class="card"><h3>器材与流星雨</h3><p>[器材参考] 建议用双筒或望远镜。ZHR 是理想条件下每小时流星数量的参考，不代表每个人实际都能看到这么多。</p><p>天气、光污染、地平线和月光都会影响实际观测。</p></article>
         </div>
       </div>
     </section>
@@ -212,10 +228,10 @@
       <div class="wrap section-panel glass">
         <div class="section-head"><span class="section-kicker">付款后交付</span><h2>文件和导入方式都写清楚</h2><p>通过你看到本页的购买入口选择档位。付款后由平台自动发货或人工私发；公开页面不放付费日历链接。</p></div>
         <div class="grid">
-          <article class="card"><h3>Basic 买家</h3><p>收到正式文件 <strong>星历2027_爱好者版_CN.ics</strong>、购后测试小包、使用说明 PDF 和已购导入链接说明。</p><p>自愿领取英文版时，只能领取 <strong>Basic_EN.ics</strong>。</p></article>
-          <article class="card"><h3>Advanced 买家</h3><p>收到正式文件 <strong>星历2027_专业版_CN.ics</strong>、购后测试小包、使用说明 PDF 和已购导入链接说明。</p><p>专业版有 Basic 与 Advanced 两个中文入口，按需二选一。英文福利包含 <strong>Advanced_EN.ics</strong> 和 <strong>Basic_EN.ics</strong> 两个文件，导入时也选一个。</p></article>
+          <article class="card"><h3>爱好者版交付</h3><p><strong>2027-CN-Basic.ics</strong> 与 <strong>2027-EN-Basic.ics</strong>，另附 <strong>test.ics</strong>（2 条）和 <strong>guide.pdf</strong>。两个语言包可分开建日历，按需隐藏。</p></article>
+          <article class="card"><h3>专业版交付</h3><p><strong>2027-CN-Advanced.ics</strong>、<strong>2027-EN-Advanced.ics</strong>、<strong>2027-EN-Basic.ics</strong>，另附 <strong>test.ics</strong>（2 条）和 <strong>guide.pdf</strong>。专业版包含爱好者版全部内容。</p></article>
         </div>
-        <div class="callout"><strong>链接优先，文件备用：</strong>已购用户按订单消息复制导入链接，用 Safari 或系统浏览器打开。直接交付的 .ics 文件也可从系统文件、邮件或日历 App 导入；它是一个固定版本的快照，后续更新需重新获取并导入。</div>
+        <div class="callout"><strong>导入与并存：</strong>iPhone 推荐用「文件」App 长按并拖入系统「日历」；链接作为备用。不同版本和语言可分别建日历并存，平时建议只显示正在看的日历。若想更换而不并存，可先隐藏或删除旧日历再导入新包。文件是快照，后续更新需重新获取并导入。</div>
       </div>
     </section>
 
@@ -224,7 +240,7 @@
         <div class="section-head"><span class="section-kicker">手机小提示</span><h2>不同手机，打开方式略有不同</h2></div>
         <div class="grid">
           <article class="card"><h3>微信里</h3><p>在微信里可能打不开，这很正常。请复制链接到 Safari、Chrome 等系统浏览器打开。如果收到 .ics 文件，别直接预览；先保存，再用系统浏览器、邮件或“文件”App 打开。</p></article>
-          <article class="card"><h3>iPhone / Gmail</h3><p>iPhone 用 Safari 打开 .ics 链接。若 Gmail 只显示列表、没有“添加全部”，把链接复制到 Safari 或系统浏览器再打开。</p></article>
+          <article class="card"><h3>iPhone / Gmail</h3><p>iPhone 推荐把 .ics 保存到「文件」App 后长按拖入系统「日历」；链接导入作为备用。若 Gmail 只显示列表、没有“添加全部”，把链接复制到 Safari 或系统浏览器再打开。</p></article>
           <article class="card"><h3>安卓手机</h3><p>部分机型会先下载 .ics。下载后选择用系统“日历”打开；找不到导入入口时，先试系统自带日历或从文件 App 打开。</p></article>
           <article class="card"><h3>提醒没有响</h3><p>检查日历 App 的事件提醒设置和系统通知权限。不同手机、日历 App 的提醒方式会有区别。</p></article>
         </div>
@@ -235,16 +251,18 @@
       <div class="wrap section-panel glass">
         <div class="section-head"><span class="section-kicker">想多了解一点</span><h2>常见问题</h2><p>点开你关心的问题看简要说明。</p></div>
         <div class="faq-list">
-          <details><summary>付款后会收到什么？</summary><p>所购档位的中文正式 .ics、约 2–3 条的购后测试小包、使用说明 PDF，以及已购用户复制导入链接的说明。测试小包用于确认手机显示和日历归属。</p></details>
+          <details><summary>付款后会收到什么？</summary><p>爱好者版：2027-CN-Basic.ics、2027-EN-Basic.ics、test.ics（2 条）和 guide.pdf。专业版：2027-CN-Advanced.ics、2027-EN-Advanced.ics、2027-EN-Basic.ics、test.ics（2 条）和 guide.pdf。已购用户另有对应导入链接说明。</p></details>
           <details><summary>导入弹窗里能选日历怎么办？</summary><p>点日历选择入口，新建“2027 天文日程-测试”并选中，再点“添加全部 / 导入”。确认测试显示正常后，删除整个测试日历；导正式包前再建“2027 天文日程”并设为默认。</p></details>
-          <details><summary>如果弹窗只有“添加全部”，没有日历选择呢？</summary><p>有些 iPhone 会把事件直接放进默认日历。测试小包只有 2–3 条，可以先确认显示；正式包导入前，到日历 App 的日历列表新建“2027 天文日程”并设为默认。如果测试事件已经进主日历，清掉这几条即可。</p></details>
+          <details><summary>如果弹窗只有“添加全部”，没有日历选择呢？</summary><p>有些 iPhone 会把事件直接放进默认日历。测试小包只有 2 条，可以先确认显示；正式包导入前，到日历 App 的日历列表新建“2027 天文日程”并设为默认。如果测试事件已经进主日历，清掉这两条即可。</p></details>
           <details><summary>以后怎么删？</summary><p>在日历列表删除“2027 天文日程”或“2027 天文日程-测试”整个日历；暂时不想看也可以先隐藏。只有没建专用日历、正式事件误进主日历时，才需要逐条删或批量清理。</p></details>
-          <details><summary>专业版的两个中文入口可以一起导吗？</summary><p>不要。Advanced 已包含 Basic；同一日历只导一个中文包。Basic 和 Advanced 二选一。</p></details>
-          <details><summary>英文福利怎么发？</summary><p>Basic 买家只收到 Basic_EN.ics，不能领 Advanced_EN.ics。Advanced 买家会收到 Advanced_EN.ics 和 Basic_EN.ics 两个文件；放进同一日历时按需导入一个，不要同时导。英文福利自愿领取，不影响中文版使用。</p></details>
-          <details><summary>链接和直接收到的文件有什么区别？</summary><p>链接复制后用系统浏览器打开；直接交付的 .ics 文件可从系统文件、邮件或日历 App 导入。文件是快照，之后更新需要重新获取并导入。</p></details>
+          <details><summary>专业版的 Basic 和 Advanced 可以同时保留吗？</summary><p>可以分别导入两个日历并存；想少看时隐藏其中一本。Advanced 已包含 Basic，因此同一本日历里不要叠加导入，否则重合事件可能重复显示。</p></details>
+          <details><summary>中文和英文可以一起保留吗？专业版和爱好者版呢？</summary><p>可以分开建日历并存，因为五个包的独立日程编号互不冲突。想同时保留时，中文版、英文版、Basic、Advanced 各放进不同日历，按需隐藏不看的日历。同一本日历里不建议叠加重复内容；平时只显示一本会更清楚。</p></details>
+          <details><summary>iPhone 怎么用「文件」App 导入？</summary><p>推荐直接文件方式：把 .ics 存入「文件」App，左手长按不松开，右手从底部上划回桌面并打开系统「日历」，左手继续按住文件拖到 2027 年任意一天再松手，根据弹窗完成导入。导入前先建专用日历并设为默认。全程最后一步前都要按住文件。</p></details>
+          <details><summary>链接和直接收到的文件有什么区别？</summary><p>iPhone 推荐直接在「文件」App 长按拖入「日历」；已购用户也可复制对应 .ics 链接到 Safari / Chrome 等系统浏览器，通常会出现“添加全部”。部分安卓浏览器可能只下载或无法打开，先用 2 条测试包确认机型，再选择链接或文件导入。文件是快照，更新后需重新获取并导入。</p></details>
           <details><summary>日程时间是北京时间吗？</summary><p>中文版按北京时间 Asia/Shanghai（UTC+8）展示，文件内部的具体时刻按 UTC 保存，手机会按设备时区换算。请确认手机时区为北京时间。英文版备注写明 UTC 或时区标准。</p></details>
           <details><summary>不同天文台时间为什么会差一点？</summary><p>历表、时间标准、观测地点和事件定义可能不同。关键天象做了多来源比对；部分月亮 / 行星接近、月球近远地点和行星几何事件还用 Skyfield + JPL DE440 独立重算。差异会在备注中说明。</p></details>
           <details><summary>1 月 16 日上弦为什么是 04:34，紫金山列 04:35？</summary><p>当前日程换算为北京时间 04:34；紫金山天文台年历表列 04:35。该表只标到分钟且未注明时间标准，所以保留差异说明，不据此修改数据。<a href="https://www.pmo.cas.cn/xwdt2019/kpdt2019/202203/P020251230620718707826.pdf#page=7" rel="noopener">查看紫金山天文台年历表</a>。</p></details>
+          <details><summary>日历里的表情和标签是什么意思？</summary><p>页面上方的图例卡片列出星级、观测方式、天体类别和条件标签。ZHR 是理想条件下的每小时数量参考，不是每个人实际都能看到这么多。</p></details>
           <details><summary>“单源”或“近似参考”是什么意思？</summary><p>表示暂时只有一个独立来源，或某参数使用近似参考；备注会标明，不把它当成精确承诺。</p></details>
           <details><summary>日历里的天象各地都能看到吗？</summary><p>不一定。日食、月掩和低空天象有地域差异，也受天气、遮挡、光污染、月光和器材影响。重要观测前请看事件备注和当地条件。</p></details>
         </div>
